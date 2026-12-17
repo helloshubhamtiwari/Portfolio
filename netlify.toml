@@ -1,0 +1,21 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[[redirects]]
+  from = "http://paste_your_final_domain_here/*"
+  to = "https://paste_your_final_domain_here/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.paste_your_final_domain_here/*"
+  to = "https://paste_your_final_domain_here/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.paste_your_final_domain_here/*"
+  to = "https://paste_your_final_domain_here/:splat"
+  status = 301
+  force = true

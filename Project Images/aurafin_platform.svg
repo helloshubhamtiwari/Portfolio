@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ECE9E1"/>
+      <stop offset="100%" stop-color="#DDD8CC"/>
+    </linearGradient>
+    <linearGradient id="chartArea" x1="0" y1="420" x2="0" y2="690" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E0532C" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#E0532C" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="cardShadow" x="100" y="70" width="1400" height="780" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="28" stdDeviation="32" flood-color="#111110" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <!-- Studio Architectural Backdrop -->
+  <rect width="1600" height="900" fill="url(#bgGrad)"/>
+  <circle cx="1380" cy="140" r="260" fill="#E0532C" fill-opacity="0.06"/>
+  <circle cx="220" cy="780" r="220" fill="#141413" fill-opacity="0.05"/>
+
+  <!-- Browser / Dashboard Frame -->
+  <g filter="url(#cardShadow)">
+    <rect x="140" y="95" width="1320" height="710" rx="28" fill="#121211"/>
+    <rect x="141" y="96" width="1318" height="708" rx="27" stroke="#2B2B29" stroke-width="2"/>
+
+    <!-- Top Browser Chrome -->
+    <rect x="140" y="95" width="1320" height="58" rx="28" fill="#1A1A18"/>
+    <rect x="140" y="128" width="1320" height="25" fill="#1A1A18"/>
+    <circle cx="182" cy="124" r="7" fill="#E0532C"/>
+    <circle cx="206" cy="124" r="7" fill="#4B4B47"/>
+    <circle cx="230" cy="124" r="7" fill="#4B4B47"/>
+    <rect x="590" y="110" width="420" height="28" rx="14" fill="#111110" stroke="#2D2D2B"/>
+    <text x="800" y="129" text-anchor="middle" fill="#A1A19A" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" letter-spacing="1.5">AURAFIN.APP — WEALTH &amp; CASHFLOW OS</text>
+
+    <!-- Left Sidebar -->
+    <rect x="164" y="176" width="215" height="604" rx="18" fill="#181816" stroke="#262624"/>
+    <rect x="188" y="204" width="32" height="32" rx="9" fill="#E0532C"/>
+    <text x="204" y="226" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="16" font-weight="800">A</text>
+    <text x="232" y="226" fill="#F4F1EA" font-family="system-ui, sans-serif" font-size="18" font-weight="800" letter-spacing="1">AURAFIN</text>
+
+    <!-- Nav Items -->
+    <rect x="184" y="268" width="175" height="40" rx="10" fill="#E0532C" fill-opacity="0.14" stroke="#E0532C" stroke-opacity="0.4"/>
+    <text x="206" y="293" fill="#F4F1EA" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Overview</text>
+    <text x="206" y="338" fill="#8C8C84" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Cashflow &amp; Burn</text>
+    <text x="206" y="380" fill="#8C8C84" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Asset Allocation</text>
+    <text x="206" y="422" fill="#8C8C84" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Treasury Accounts</text>
+    <text x="206" y="464" fill="#8C8C84" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Tax Forecasting</text>
+
+    <rect x="184" y="660" width="175" height="96" rx="14" fill="#121211" stroke="#2A2A27"/>
+    <text x="202" y="690" fill="#8C8C84" font-family="monospace" font-size="11" letter-spacing="1">NET RUNWAY</text>
+    <text x="202" y="724" fill="#F4F1EA" font-family="system-ui, sans-serif" font-size="24" font-weight="800">24.6 MO</text>
+    <text x="202" y="744" fill="#34D399" font-family="monospace" font-size="11">+12.4% QoQ</text>
+
+    <!-- Main Dashboard Header -->
+    <text x="410" y="216" fill="#8C8C84" font-family="monospace" font-size="12" letter-spacing="2">FINANCIAL MANAGEMENT PLATFORM • UI/UX CASE STUDY</text>
+    <text x="410" y="252" fill="#F4F1EA" font-family="system-ui, sans-serif" font-size="28" font-weight="800">Portfolio &amp; Liquidity Telemetry</text>
+    <rect x="1280" y="216" width="148" height="38" rx="19" fill="#F4F1EA"/>
+    <text x="1354" y="240" text-anchor="middle" fill="#121211" font-family="system-ui, sans-serif" font-size="12" font-weight="800">EXPORT REPORT</text>
+
+    <!-- KPI Row -->
+    <rect x="410" y="282" width="322" height="122" rx="18" fill="#181816" stroke="#282825"/>
+    <text x="436" y="314" fill="#8C8C84" font-family="monospace" font-size="11" letter-spacing="1.4">TOTAL LIQUIDITY</text>
+    <text x="436" y="356" fill="#F4F1EA" font-family="system-ui, sans-serif" font-size="32" font-weight="800">$2,480,940</text>
+    <rect x="436" y="370" width="84" height="22" rx="11" fill="#34D399" fill-opacity="0.16"/>
+    <text x="478" y="385" text-anchor="middle" fill="#34D399" font-family="monospace" font-size="11" font-weight="700">+18.2%</text>
+
+    <rect x="754" y="282" width="322" height="122" rx="18" fill="#181816" stroke="#282825"/>
+    <text x="780" y="314" fill="#8C8C84" font-family="monospace" font-size="11" letter-spacing="1.4">MONTHLY INFLOW</text>
+    <text x="780" y="356" fill="#F4F1EA" font-family="system-ui, sans-serif" font-size="32" font-weight="800">$184,320</text>
+    <rect x="780" y="370" width="84" height="22" rx="11" fill="#E0532C" fill-opacity="0.18"/>
+    <text x="822" y="385" text-anchor="middle" fill="#F28567" font-family="monospace" font-size="11" font-weight="700">ON TARGET</text>
+
+    <rect x="1098" y="282" width="330" height="122" rx="18" fill="#181816" stroke="#282825"/>
+    <text x="1124" y="314" fill="#8C8C84" font-family="monospace" font-size="11" letter-spacing="1.4">NET SAVINGS RATIO</text>
+    <text x="1124" y="356" fill="#F4F1EA" font-family="system-ui, sans-serif" font-size="32" font-weight="800">42.8%</text>
+    <rect x="1124" y="370" width="98" height="22" rx="11" fill="#F4F1EA" fill-opacity="0.1"/>
+    <text x="1173" y="385" text-anchor="middle" fill="#D5D2CA" font-family="monospace" font-size="11" font-weight="700">LOW RISK</text>
+
+    <!-- Main Chart Card -->
+    <rect x="410" y="426" width="666" height="354" rx="20" fill="#181816" stroke="#282825"/>
+    <text x="438" y="464" fill="#F4F1EA" font-family="system-ui, sans-serif" font-size="16" font-weight="700">Cashflow Velocity &amp; Forecast</text>
+    <text x="438" y="486" fill="#8C8C84" font-family="monospace" font-size="11">JAN — DEC • REAL-TIME TELEMETRY</text>
+
+    <!-- Grid Lines -->
+    <line x1="438" y1="535" x2="1046" y2="535" stroke="#262624" stroke-dasharray="4 6"/>
+    <line x1="438" y1="595" x2="1046" y2="595" stroke="#262624" stroke-dasharray="4 6"/>
+    <line x1="438" y1="655" x2="1046" y2="655" stroke="#262624" stroke-dasharray="4 6"/>
+    <line x1="438" y1="715" x2="1046" y2="715" stroke="#262624"/>
+
+    <!-- Area & Line Chart -->
+    <path d="M438 680 C510 660, 560 585, 620 605 C690 625, 740 535, 810 545 C885 556, 945 488, 1046 472 L1046 715 L438 715 Z" fill="url(#chartArea)"/>
+    <path d="M438 680 C510 660, 560 585, 620 605 C690 625, 740 535, 810 545 C885 556, 945 488, 1046 472" stroke="#E0532C" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="810" cy="545" r="7" fill="#F4F1EA" stroke="#E0532C" stroke-width="4"/>
+    <circle cx="1046" cy="472" r="7" fill="#F4F1EA" stroke="#E0532C" stroke-width="4"/>
+
+    <text x="438" y="746" fill="#70706A" font-family="monospace" font-size="11">Q1</text>
+    <text x="635" y="746" fill="#70706A" font-family="monospace" font-size="11">Q2</text>
+    <text x="835" y="746" fill="#70706A" font-family="monospace" font-size="11">Q3</text>
+    <text x="1025" y="746" fill="#F4F1EA" font-family="monospace" font-size="11">Q4</text>
+
+    <!-- Right Panel: Portfolio Allocation -->
+    <rect x="1098" y="426" width="330" height="354" rx="20" fill="#181816" stroke="#282825"/>
+    <text x="1124" y="464" fill="#F4F1EA" font-family="system-ui, sans-serif" font-size="16" font-weight="700">Asset Allocation</text>
+    <text x="1124" y="486" fill="#8C8C84" font-family="monospace" font-size="11">DIVERSIFIED PORTFOLIO</text>
+
+    <text x="1124" y="535" fill="#D5D2CA" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Treasury &amp; Bonds</text>
+    <text x="1402" y="535" text-anchor="end" fill="#F4F1EA" font-family="monospace" font-size="13">44%</text>
+    <rect x="1124" y="547" width="278" height="8" rx="4" fill="#262624"/>
+    <rect x="1124" y="547" width="122" height="8" rx="4" fill="#E0532C"/>
+
+    <text x="1124" y="595" fill="#D5D2CA" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Global Equities</text>
+    <text x="1402" y="595" text-anchor="end" fill="#F4F1EA" font-family="monospace" font-size="13">32%</text>
+    <rect x="1124" y="607" width="278" height="8" rx="4" fill="#262624"/>
+    <rect x="1124" y="607" width="89" height="8" rx="4" fill="#F4F1EA"/>
+
+    <text x="1124" y="655" fill="#D5D2CA" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Liquid Reserves</text>
+    <text x="1402" y="655" text-anchor="end" fill="#F4F1EA" font-family="monospace" font-size="13">24%</text>
+    <rect x="1124" y="667" width="278" height="8" rx="4" fill="#262624"/>
+    <rect x="1124" y="667" width="67" height="8" rx="4" fill="#34D399"/>
+
+    <rect x="1124" y="704" width="278" height="52" rx="12" fill="#121211" stroke="#2B2B29"/>
+    <text x="1142" y="734" fill="#A1A19A" font-family="monospace" font-size="11">REBALANCE STATUS: OPTIMAL</text>
+  </g>
+</svg>
+

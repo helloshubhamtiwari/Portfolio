@@ -1,0 +1,415 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.safe-bottom-pad {
+  padding-bottom: 3rem;
+  padding-bottom: max(3rem, env(safe-area-inset-bottom));
+}
+
+.safe-drawer-pad {
+  padding-top: 2rem;
+  padding-top: max(2rem, env(safe-area-inset-top));
+  padding-bottom: 2rem;
+  padding-bottom: max(2rem, env(safe-area-inset-bottom));
+  padding-right: 2rem;
+  padding-right: max(2rem, env(safe-area-inset-right));
+}
+
+/* Browser compatibility fallbacks */
+.vh-about {
+  min-height: 175vh;
+  min-height: 175svh;
+}
+
+.vh-screen-dyn {
+  height: 100vh;
+  height: 100dvh;
+}
+
+.max-vh-modal {
+  max-height: 90vh;
+  max-height: 90dvh;
+}
+
+.footer-callout-clamp {
+  font-size: 3rem;
+  font-size: clamp(2.5rem, 12vw, 9.5rem);
+}
+
+@supports not (aspect-ratio: 16 / 10) {
+  .aspect-\[16\/10\] {
+    position: relative;
+    padding-bottom: 62.5%;
+    height: 0;
+  }
+  .aspect-\[16\/10\] > img,
+  .aspect-\[16\/10\] > picture {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+}
+
+/* ============================================================
+   EXPERIENCE HORIZONTAL SPATIAL CANVAS
+   ============================================================ */
+#experience {
+  height: auto;
+}
+
+#exp-sticky-viewport {
+  position: relative;
+  height: auto;
+}
+
+@media (min-width: 768px) {
+  #experience {
+    height: 280vh;
+    height: 280svh;
+  }
+  #exp-sticky-viewport {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    height: 100dvh;
+  }
+}
+
+#exp-horizontal-stage {
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
+  touch-action: pan-y;
+}
+
+.exp-panel {
+  will-change: transform, opacity;
+}
+
+.exp-date-bg {
+  will-change: transform;
+}
+
+#exp-hud-progress {
+  transform-origin: left center;
+  transform: scaleX(0);
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #experience {
+    height: auto !important;
+  }
+  #exp-sticky-viewport {
+    position: relative !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+  #exp-horizontal-stage {
+    flex-direction: column !important;
+    width: 100% !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .exp-panel {
+    width: 100% !important;
+    padding-top: 3.5rem !important;
+    padding-bottom: 3.5rem !important;
+  }
+}
+
+/* ============================================================
+   LITE MODE (slow connections, weak hardware, or manual toggle)
+   ============================================================ */
+html.lite-mode #experience {
+  height: auto !important;
+}
+
+html.lite-mode #exp-sticky-viewport {
+  position: relative !important;
+  height: auto !important;
+  overflow: visible !important;
+}
+
+html.lite-mode #exp-horizontal-stage {
+  flex-direction: column !important;
+  width: 100% !important;
+  transform: none !important;
+  transition: none !important;
+}
+
+html.lite-mode .exp-panel {
+  width: 100% !important;
+  padding-top: 2.75rem !important;
+  padding-bottom: 2.75rem !important;
+}
+
+html.lite-mode #about {
+  min-height: auto !important;
+}
+
+html.lite-mode #about-sticky-stage {
+  position: relative !important;
+  height: auto !important;
+  padding-top: 3.5rem;
+  padding-bottom: 3.5rem;
+}
+
+html.lite-mode #about-stage-inner {
+  height: auto !important;
+  gap: 1.5rem;
+}
+
+html.lite-mode #sem-media-container {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  transform: none !important;
+  width: 100% !important;
+  max-width: 960px !important;
+  height: auto !important;
+  min-height: 360px !important;
+  max-height: none !important;
+}
+
+html.lite-mode #sem-media-blur {
+  display: none !important;
+}
+
+html.lite-mode #sem-media-content {
+  position: relative !important;
+  opacity: 1 !important;
+  pointer-events: auto !important;
+  transform: none !important;
+  min-height: 360px;
+}
+
+html.lite-mode #sem-media-img {
+  position: absolute !important;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+html.lite-mode #sem-title-first,
+html.lite-mode #sem-title-rest {
+  transform: none !important;
+  opacity: 1 !important;
+}
+
+html.lite-mode .footer-reveal-item {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+}
+
+html.lite-mode #works-wheel-container {
+  height: auto !important;
+}
+
+html.lite-mode #works-wheel-stage-wrap {
+  height: auto !important;
+}
+
+/* ============================================================
+   MODALS, ACCORDION, FOOTER & HOVER STATES
+   ============================================================ */
+#project-modal {
+  transition: opacity 320ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+#project-modal-card {
+  transition: transform 380ms cubic-bezier(0.16, 1, 0.3, 1), opacity 300ms cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform, opacity;
+  transform: translate3d(0, 0, 0);
+}
+
+.footer-metallic-title {
+  color: #F5F2EB;
+  background: linear-gradient(180deg, #F5F2EB 0%, #B8B2A6 55%, #55534D 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: opacity 0.25s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .footer-metallic-title:hover {
+    opacity: 0.88;
+  }
+  .circle-btn:hover {
+    border-color: #141413;
+    transform: scale(1.06);
+    background-color: #EAE5D9;
+  }
+}
+
+@media (hover: none) {
+  *,
+  *::before,
+  *::after {
+    cursor: auto !important;
+  }
+  .touch-always-arrow {
+    opacity: 1 !important;
+  }
+  .circle-btn:hover,
+  .footer-metallic-title:hover {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+/* Accordion transition styles */
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.25s ease, margin 0.25s ease;
+  opacity: 0;
+}
+
+.accordion-item.active .accordion-content {
+  max-height: 360px;
+  opacity: 1;
+  margin-top: 1rem;
+}
+
+/* Footer upward reveal — animates ONLY transform and opacity */
+.footer-reveal-item {
+  opacity: 0;
+  transform: translate3d(0, 28px, 0);
+  transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform, opacity;
+}
+
+#contact.footer-section-active .footer-reveal-item {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+#contact.footer-section-active .footer-delay-1 { transition-delay: 0.04s; }
+#contact.footer-section-active .footer-delay-2 { transition-delay: 0.1s; }
+#contact.footer-section-active .footer-delay-3 { transition-delay: 0.14s; }
+#contact.footer-section-active .footer-delay-4 { transition-delay: 0.18s; }
+#contact.footer-section-active .footer-delay-5 { transition-delay: 0.22s; }
+#contact.footer-section-active .footer-delay-6 { transition-delay: 0.26s; }
+#contact.footer-section-active .footer-delay-7 { transition-delay: 0.32s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-reveal-item {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .accordion-content,
+  #project-modal,
+  #project-modal-card {
+    transition: none !important;
+  }
+}
+
+/* FlexCarousel UI styles */
+.flex-carousel {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-x: contain;
+  outline: none;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .flex-carousel { cursor: grab; }
+  .flex-carousel[data-hover='open'] { cursor: zoom-in; }
+  .flex-carousel[data-hover='close'] { cursor: zoom-out; }
+  .flex-carousel[data-dragging] { cursor: grabbing; }
+}
+
+@media (hover: none) {
+  .flex-carousel,
+  .flex-carousel[data-hover='open'],
+  .flex-carousel[data-hover='close'],
+  .flex-carousel[data-dragging] {
+    cursor: auto !important;
+  }
+}
+
+.flex-carousel:focus-visible {
+  box-shadow: inset 0 0 0 2px #E0532C;
+}
+
+.flex-carousel__caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(50% + var(--flex-carousel-half) * var(--flex-carousel-lift, 1) + 18px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 0 16px;
+  pointer-events: none;
+  text-align: center;
+  animation: flex-carousel-reveal 700ms ease both;
+}
+
+.flex-carousel__title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 100%;
+  font-size: 14px;
+  font-size: clamp(13px, 2.2vw, 15px);
+  font-weight: 600;
+  line-height: 1.35;
+  animation: flex-carousel-title 480ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.flex-carousel__subtitle {
+  font-weight: 400;
+  opacity: 0.72;
+}
+
+.flex-carousel__live {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@keyframes flex-carousel-title {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes flex-carousel-reveal {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flex-carousel__caption,
+  .flex-carousel__title {
+    animation: none;
+  }
+}

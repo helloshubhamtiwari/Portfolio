@@ -1,0 +1,26 @@
+{
+  "name": "portfolio-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Monochrome Editorial Developer & Designer Portfolio",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/build.mjs && python server.py 8080",
+    "build": "node scripts/build.mjs",
+    "preview": "python server.py 8080",
+    "start": "python3 server.py 8080"
+  },
+  "dependencies": {
+    "ogl": "^1.0.11"
+  },
+  "devDependencies": {
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
+    "@fontsource/instrument-serif": "^5.3.1",
+    "@tailwindcss/forms": "^0.5.11",
+    "esbuild": "^0.28.0",
+    "html-minifier-terser": "^7.2.0",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^3.4.19"
+  }
+}

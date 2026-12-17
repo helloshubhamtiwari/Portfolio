@@ -1,0 +1,24 @@
+{
+  "name": "Shubham Tiwari — UI/UX Designer & Frontend Developer",
+  "short_name": "Shubham Tiwari",
+  "description": "Portfolio of Shubham Tiwari, UI/UX Designer & Frontend Developer in Ludhiana, Punjab, India.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F5F2EB",
+  "theme_color": "#F5F2EB",
+  "icons": [
+    {
+      "src": "/assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <title>Shubham Tiwari | UI/UX Designer &amp; Frontend Developer</title>
+  <meta name="description" content="Shubham Tiwari is a UI/UX Designer &amp; Frontend Developer in Ludhiana, Punjab, India specializing in Figma, React, and TypeScript. Open to work and relocation.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Shubham Tiwari">
+  <meta name="theme-color" content="#F5F2EB">
+  <link rel="canonical" href="{{SITE_URL}}/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Shubham Tiwari Portfolio">
+  <meta property="og:title" content="Shubham Tiwari | UI/UX Designer &amp; Frontend Developer">
+  <meta property="og:description" content="UI/UX Designer &amp; Frontend Developer in Ludhiana, Punjab, India crafting accessible digital products with Figma, React, and TypeScript. Open to work and relocation.">
+  <meta property="og:url" content="{{SITE_URL}}/">
+  <meta property="og:image" content="{{SITE_URL}}/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Shubham Tiwari — UI/UX Designer &amp; Frontend Developer Portfolio">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shubham Tiwari | UI/UX Designer &amp; Frontend Developer">
+  <meta name="twitter:description" content="UI/UX Designer &amp; Frontend Developer in Ludhiana, Punjab, India crafting accessible digital products with Figma, React, and TypeScript.">
+  <meta name="twitter:image" content="{{SITE_URL}}/assets/og-image.jpg">
+  <meta name="twitter:image:alt" content="Shubham Tiwari — UI/UX Designer &amp; Frontend Developer Portfolio">
+
+  <!-- Full Favicon & PWA Manifest Set -->
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+
+  <!-- Preload Primary Self-Hosted Font & Hero Portrait -->
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  {{HERO_PRELOAD}}
+
+  <!-- JSON-LD Structured Data (Person + WebSite) -->
+  {{JSON_LD}}
+
+  <!-- Critical Above-the-Fold CSS -->
+  <style>{{CRITICAL_CSS}}</style>
+
+  <!-- Full Stylesheet (Non-Blocking) -->
+  <link rel="preload" href="{{FULL_CSS_HREF}}" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="{{FULL_CSS_HREF}}"></noscript>
+</head>
+<body class="antialiased text-[#141413] bg-[#F5F2EB]">
+
+  <!-- Non-Blocking Slim Progress Bar (visible only if load > 1s, auto-hides <= 4s) -->
+  <div id="st-slim-loader" class="st-slim-loader" aria-hidden="true">
+    <div id="st-slim-loader-bar" class="st-slim-loader-bar"></div>
+  </div>
+
+  <!-- Accessibility: Skip to Main Content -->
+  <a href="#home" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[1000000] focus:min-h-[44px] focus:inline-flex focus:items-center focus:px-4 focus:py-2.5 focus:rounded-full focus:bg-[#141413] focus:text-white focus:font-mono focus:text-xs focus:font-bold focus:shadow-xl">
+    SKIP TO MAIN CONTENT
+  </a>
+
+  <!-- No-JS Readable Fallback Summary -->
+  <noscript>
+    <div class="max-w-[1400px] mx-auto px-5 sm:px-6 md:px-14 pt-4">
+      <div class="rounded-2xl border border-[#DDD8CC] bg-white p-4 sm:p-5 text-xs sm:text-sm text-[#141413] flex flex-wrap items-center justify-between gap-3">
+        <p>
+          <strong>Shubham Tiwari</strong> — UI/UX Designer &amp; Frontend Developer based in Ludhiana, Punjab, India. Skilled in Figma, React, TypeScript &amp; Design Systems.
+        </p>
+        <div class="flex flex-wrap items-center gap-3 font-mono text-xs">
+          <a href="mailto:Shubhamtiwariinbox@gmail.com" class="underline">Shubhamtiwariinbox@gmail.com</a>
+          <a href="assets/Shubham-Tiwari-Resume.pdf" target="_blank" rel="noopener noreferrer" class="underline">Resume PDF</a>
+          <a href="https://github.com/helloshubhamtiwari" target="_blank" rel="noopener noreferrer" class="underline">GitHub</a>
+          <a href="https://www.linkedin.com/in/shubamtiwari-dev" target="_blank" rel="noopener noreferrer" class="underline">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </noscript>
+
+  <!-- Notification Toast Container -->
+  <div id="toast-container" role="status" aria-live="polite" aria-atomic="true" class="fixed right-4 sm:right-6 z-50 flex flex-col gap-2 pointer-events-none" style="bottom: max(1.5rem, env(safe-area-inset-bottom));"></div>
+
+  <!-- BEGIN: Navigation Header -->
+  <header class="relative z-40 bg-[#F5F2EB]/95 backdrop-blur-md transition-all duration-300 w-full safe-top-pad pb-4 px-5 sm:px-6 md:px-14 max-w-[1400px] mx-auto flex items-center justify-between gap-3" data-purpose="site-navigation">
+    <div class="flex items-center gap-4 lg:gap-7 min-w-0">
+      <a class="group min-h-[44px] inline-flex items-center font-extrabold text-sm md:text-base tracking-[0.14em] uppercase text-[#141413] whitespace-nowrap" href="#home">
+        <span>SHUBHAM TIWARI</span>
+      </a>
+      <span class="hidden lg:block w-20 xl:w-28 h-[1px] bg-[#C9C3B6]" aria-hidden="true"></span>
+    </div>
+
+    <div class="flex items-center gap-2 sm:gap-3">
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-1 text-[11px] font-semibold tracking-[0.15em] uppercase text-[#4A4944]">
+        <a id="nav-home" class="min-h-[44px] px-2.5 inline-flex items-center rounded-lg hover:text-[#141413] transition-colors" href="#home">HOME</a>
+        <span class="text-[#9E998E]" aria-hidden="true">&bull;</span>
+        <a id="nav-about" class="min-h-[44px] px-2.5 inline-flex items-center rounded-lg hover:text-[#141413] transition-colors" href="#about">ABOUT</a>
+        <span class="text-[#9E998E]" aria-hidden="true">&bull;</span>
+        <a id="nav-experience" class="min-h-[44px] px-2.5 inline-flex items-center rounded-lg hover:text-[#141413] transition-colors" href="#experience">JOURNEY</a>
+        <span class="text-[#9E998E]" aria-hidden="true">&bull;</span>
+        <a id="nav-projects" class="min-h-[44px] px-2.5 inline-flex items-center rounded-lg hover:text-[#141413] transition-colors" href="#projects">PROJECTS</a>
+        <span class="text-[#9E998E]" aria-hidden="true">&bull;</span>
+        <a id="nav-services" class="min-h-[44px] px-2.5 inline-flex items-center rounded-lg hover:text-[#141413] transition-colors" href="#services">SKILLS</a>
+      </nav>
+
+      <span id="nav-resume-slot" class="hidden md:inline-flex">
+        <a href="{{RESUME_LINK}}" target="_blank" rel="noopener noreferrer" class="min-h-[44px] inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-[#141413] text-[#141413] hover:bg-[#141413] hover:text-white text-[11px] font-mono font-semibold tracking-[0.14em] uppercase transition-colors whitespace-nowrap">RESUME ↓</a>
+      </span>
+
+      <button type="button" onclick="window.openContactModal && window.openContactModal()" class="hidden md:inline-flex items-center gap-1.5 min-h-[44px] px-4 py-2 rounded-full bg-[#141413] hover:bg-[#E0532C] text-white text-[11px] font-mono font-semibold tracking-[0.14em] uppercase transition-colors shadow-sm whitespace-nowrap">
+        <span>CONTACT</span>
+        <span aria-hidden="true">↗</span>
+      </button>
+
+      <button id="mobile-menu-btn" type="button" onclick="window.toggleMobileMenu && window.toggleMobileMenu()" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer" class="md:hidden w-11 h-11 rounded-full border border-[#DDD8CC] bg-white/90 flex items-center justify-center hover:border-[#141413] transition text-[#141413] shrink-0">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" x2="20" y1="7" y2="7"></line><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="17" y2="17"></line></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile navigation" onclick="if(event.target === this && window.toggleMobileMenu) window.toggleMobileMenu()" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300 flex justify-end">
+    <div id="mobile-drawer-content" class="w-full max-w-sm bg-[#F5F2EB] h-full p-6 sm:p-8 safe-drawer-pad flex flex-col justify-between transform translate-x-full transition-transform duration-300 shadow-2xl overflow-y-auto">
+      <div>
+        <div class="flex items-center justify-between pb-5 border-b border-[#DDD8CC]">
+          <span class="font-extrabold text-lg tracking-tight flex items-center gap-1.5">SHUBHAM<span class="w-2 h-2 rounded-full bg-[#E0532C] inline-block" aria-hidden="true"></span></span>
+          <button id="mobile-menu-close" type="button" onclick="window.toggleMobileMenu && window.toggleMobileMenu()" aria-label="Close navigation menu" class="w-11 h-11 rounded-full border border-[#C9C3B6] flex items-center justify-center text-[#141413] hover:border-[#141413] bg-white">
+            ✕
+          </button>
+        </div>
+        <nav aria-label="Mobile navigation links" class="flex flex-col gap-1 mt-5 text-base font-bold tracking-wider">
+          <a onclick="window.toggleMobileMenu && window.toggleMobileMenu()" href="#home" class="min-h-[48px] flex items-center border-b border-[#DDD8CC] hover:text-[#BC3C18]">HOME</a>
+          <a onclick="window.toggleMobileMenu && window.toggleMobileMenu()" href="#about" class="min-h-[48px] flex items-center border-b border-[#DDD8CC] hover:text-[#BC3C18]">ABOUT ME</a>
+          <a onclick="window.toggleMobileMenu && window.toggleMobileMenu()" href="#experience" class="min-h-[48px] flex items-center border-b border-[#DDD8CC] hover:text-[#BC3C18]">EXPERIENCE</a>
+          <a onclick="window.toggleMobileMenu && window.toggleMobileMenu()" href="#projects" class="min-h-[48px] flex items-center border-b border-[#DDD8CC] hover:text-[#BC3C18]">FEATURED WORK</a>
+          <a onclick="window.toggleMobileMenu && window.toggleMobileMenu()" href="#landing-pages" class="min-h-[48px] flex items-center border-b border-[#DDD8CC] hover:text-[#BC3C18]">UI ARCHIVE</a>
+          <a onclick="window.toggleMobileMenu && window.toggleMobileMenu()" href="#services" class="min-h-[48px] flex items-center border-b border-[#DDD8CC] hover:text-[#BC3C18]">SKILLS &amp; UX PRINCIPLES</a>
+        </nav>
+
+        <div class="mt-6 flex flex-col gap-3">
+          <span id="mobile-resume-slot" class="w-full flex">
+            <a href="{{RESUME_LINK}}" target="_blank" rel="noopener noreferrer" class="w-full min-h-[48px] inline-flex items-center justify-center gap-2 rounded-full border border-[#141413] text-[#141413] hover:bg-[#141413] hover:text-white font-mono text-xs font-bold tracking-widest uppercase transition-colors">RESUME ↓</a>
+          </span>
+          <button type="button" onclick="window.toggleMobileMenu && window.toggleMobileMenu(); window.openContactModal && window.openContactModal();" class="w-full min-h-[48px] rounded-full bg-[#141413] hover:bg-[#E0532C] text-white font-mono text-xs font-bold tracking-widest uppercase transition-colors flex items-center justify-center gap-2">
+            <span>CONTACT ME</span>
+            <span aria-hidden="true">↗</span>
+          </button>
+        </div>
+      </div>
+      <div class="pt-6 mt-6 border-t border-[#DDD8CC]">
+        <p class="font-mono text-xs uppercase tracking-widest text-[#57554F] mb-1">SHUBHAM TIWARI</p>
+        <p class="text-xs font-semibold text-[#141413]">UI/UX Designer &amp; Frontend Developer</p>
+        <p class="font-mono text-[11px] text-[#57554F] mt-1">Ludhiana, Punjab, India</p>
+      </div>
+    </div>
+  </div>
+  <!-- END: Navigation -->
+
+  <main id="main-content">
+    <!-- BEGIN: Centered Editorial Portrait Hero Section -->
+    <section class="relative max-w-[1400px] mx-auto px-5 sm:px-6 md:px-14 pt-4 sm:pt-6 md:pt-10 pb-12 md:pb-20 overflow-hidden" data-purpose="hero-section" id="home" aria-label="Introduction — Shubham Tiwari">
+      <div id="hero-title-parallax" class="text-center w-full mb-2 md:mb-4 relative z-0 select-none will-change-transform">
+        <h1 id="hero-title" class="hero-headline-clamp font-extrabold uppercase leading-[0.86] tracking-[-0.025em]">
+          <span class="sr-only">Shubham Tiwari — UI/UX Designer &amp; Frontend Developer. </span>
+          <span class="block hero-explore-shadow text-[#141413]">EXPLORE MY</span>
+          <span class="block hero-fade-title">PORTFOLIO</span>
+        </h1>
+      </div>
+
+      <div class="relative grid grid-cols-1 md:grid-cols-12 items-center gap-6 md:gap-0">
+        <!-- Left Column: Designer Tag, Scroll Button & Download Resume -->
+        <div class="md:col-span-3 flex flex-col items-start pl-1 md:pl-6 order-2 md:order-1 pt-2 md:pt-10">
+          <span class="hero-reveal-item text-[11px] md:text-xs font-semibold tracking-[0.14em] uppercase text-[#141413] mb-4 md:mb-5">
+            UI/UX DESIGNER &amp; FRONTEND DEVELOPER
+          </span>
+          <div class="hero-reveal-item flex flex-wrap items-center gap-3">
+            <a class="circle-btn w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 shrink-0" href="#about" aria-label="Scroll to About Section">
+              <svg class="w-5 h-5 text-[#141413] transform rotate-45" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </a>
+            <span id="hero-resume-slot" class="inline-flex">
+              <a href="{{RESUME_LINK}}" target="_blank" rel="noopener noreferrer" class="min-h-[44px] inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-[#141413] text-[#141413] hover:bg-[#141413] hover:text-white text-xs font-bold tracking-wider transition-colors whitespace-nowrap">Download Resume</a>
+            </span>
+          </div>
+        </div>
+
+        <!-- Center Column: Monochrome Portrait Cutout -->
+        <div id="hero-portrait-parallax" class="md:col-span-6 flex justify-center order-1 md:order-2 relative z-10 -mt-4 sm:-mt-14 md:-mt-24 lg:-mt-28 will-change-transform">
+          <div class="hero-portrait-reveal relative w-[235px] h-[338px] sm:w-[320px] sm:h-[460px] md:w-[370px] md:h-[532px] lg:w-[410px] lg:h-[590px] flex items-end justify-center hero-portrait-mask">
+            {{HERO_PICTURE}}
+          </div>
+        </div>
+
+        <!-- Right Column: Pitch Quote, Hairline & Disciplines -->
+        <div class="md:col-span-3 flex flex-col items-start text-left order-3 pt-2 md:pt-10 pl-1 md:pl-8 space-y-4 md:space-y-5">
+          <p class="hero-reveal-item text-xs uppercase font-medium leading-relaxed tracking-[0.08em] text-[#141413] max-w-[260px]">
+            I AM PASSIONATE ABOUT CREATING WEBSITES THAT STAND OUT FROM THE CROWD.
+          </p>
+
+          <div class="hero-line-expand w-8 h-[1px] bg-[#141413]/45" aria-hidden="true"></div>
+
+          <div class="flex flex-col space-y-0.5 text-xs font-semibold tracking-[0.16em] text-[#383733] uppercase">
+            <a href="#services" onclick="window.selectService && window.selectService(0)" class="hero-reveal-item group min-h-[44px] pr-3 hover:text-[#141413] transition-all inline-flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-[#E0532C] opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true"></span>
+              <span>UI/UX</span>
+              <span class="touch-always-arrow text-[#BC3C18] opacity-0 group-hover:opacity-100 transition-opacity text-[11px]" aria-hidden="true">↗</span>
+            </a>
+            <a href="#services" onclick="window.selectService && window.selectService(1)" class="hero-reveal-item group min-h-[44px] pr-3 hover:text-[#141413] transition-all inline-flex items-center gap-2">
+              <span class="w-1.5 h-1.5 rounded-full bg-[#E0532C] opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true"></span>
+              <span>DESIGN SYSTEMS</span>
+              <span class="touch-always-arrow text-[#BC3C18] opacity-0 group-hover:opacity-100 transition-opacity text-[11px]" aria-hidden="true">↗</span>
+            </a>
+            <a href="#services" onclick="window.selectService && window.selectService(2)" class="hero-reveal-item group min-h-[44px] pr-3 hover:text-[#141413] transition-all inline-flex items-center gap-2 font-extrabold text-[#141413]">
+              <span class="w-1.5 h-1.5 rounded-full bg-[#E0532C] opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true"></span>
+              <span>FRONTEND DEV</span>
+              <span class="touch-always-arrow text-[#BC3C18] opacity-0 group-hover:opacity-100 transition-opacity text-[11px]" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END: Hero Section -->
+
+    <!-- BEGIN: Editorial Profile & Mobile-First Craft Statement -->
+    <section class="max-w-[1400px] mx-auto px-5 sm:px-6 md:px-14 pb-16 md:pb-20 pt-4 border-t border-[#DDD8CC]" data-purpose="profile-statement" id="profile-statement" aria-label="Profile and Design Philosophy">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 pt-12 md:pt-16 items-start">
+        <div class="lg:col-span-4 space-y-4">
+          <h2 class="text-2xl sm:text-3xl font-black uppercase tracking-tight text-[#141413] leading-tight">
+            DESIGNING FOR CLARITY ON <span class="font-serif italic font-normal lowercase text-[#BC3C18]">every</span> DEVICE
+          </h2>
+          <div class="flex flex-wrap gap-2 pt-2">
+            <span class="px-3 py-1.5 rounded-full bg-white border border-[#DDD8CC] font-mono text-[11px] font-semibold text-[#141413]">Mobile-First</span>
+            <span class="px-3 py-1.5 rounded-full bg-white border border-[#DDD8CC] font-mono text-[11px] font-semibold text-[#141413]">Multi-Screen UX</span>
+            <span class="px-3 py-1.5 rounded-full bg-white border border-[#DDD8CC] font-mono text-[11px] font-semibold text-[#141413]">Reusable Components</span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-8 space-y-6">
+          <p class="text-base sm:text-lg md:text-xl font-medium leading-relaxed text-[#141413]">
+            As a UI/UX Designer with frontend development knowledge, I focus on creating clean, modern, user-friendly and responsive designs. I follow a mobile-first approach, maintain visual consistency, use proper spacing, typography, colors and visual hierarchy, and ensure accessibility across different screen sizes.
+          </p>
+          <p class="text-sm sm:text-base leading-relaxed text-[#57554F]">
+            While designing multi-screen experiences, I focus on smooth navigation, clear user flows, reusable components, interactive states and intuitive interactions. Based in Ludhiana, Punjab, India and working with Figma, React, and TypeScript, I am immediately available for full-time or freelance UI/UX Designer and Frontend Developer roles and willing to relocate.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-4 border-t border-[#DDD8CC]">
+            <div class="p-4 rounded-2xl bg-white border border-[#DDD8CC] flex items-center">
+              <span class="text-xs font-bold text-[#141413]">Smooth Navigation &amp; User Flows</span>
+            </div>
+            <div class="p-4 rounded-2xl bg-white border border-[#DDD8CC] flex items-center">
+              <span class="text-xs font-bold text-[#141413]">Reusable UI Components</span>
+            </div>
+            <div class="p-4 rounded-2xl bg-white border border-[#DDD8CC] flex items-center">
+              <span class="text-xs font-bold text-[#141413]">Intuitive Interactive States</span>
+            </div>
+            <div class="p-4 rounded-2xl bg-white border border-[#DDD8CC] flex items-center">
+              <span class="text-xs font-bold text-[#141413]">Accessible Across Devices</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END: Editorial Profile & Mobile-First Craft Statement -->
+
+    <!-- BEGIN: About Section (ScrollExpandMedia Component) -->
+    <section class="relative w-full bg-[#0E0E0D] text-[#F5F2EB] vh-about" id="about" aria-label="About Shubham Tiwari">
+      <div id="about-sticky-stage" class="sticky top-0 w-full vh-screen-dyn overflow-hidden flex flex-col items-center justify-start z-10">
+        <div id="sem-bg-img" class="absolute inset-0 z-0 h-full w-full pointer-events-none transition-opacity duration-150 ease-out" style="will-change: opacity; transform: translateZ(0);">
+          {{ABOUT_BG_PICTURE}}
+          <div class="absolute inset-0 bg-black/30"></div>
+        </div>
+
+        <div class="container mx-auto flex flex-col items-center justify-start relative z-10 w-full h-full">
+          <div id="about-stage-inner" class="flex flex-col items-center justify-center w-full vh-screen-dyn relative">
+            <div
+              id="sem-media-container"
+              class="absolute z-0 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 rounded-2xl overflow-hidden shadow-2xl transition-none bg-[#0B0B0C]"
+              style="width: 300px; height: 400px; max-width: 94vw; max-height: 84dvh; box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.9); border: 1px solid rgba(255,255,255,0.35); will-change: width, height; backface-visibility: hidden;"
+            >
+              <div class="relative w-full h-full overflow-hidden rounded-xl flex items-center justify-center bg-[#0B0B0C]">
+                {{ABOUT_FOCUS_PICTURE}}
+                <img
+                  id="sem-media-blur"
+                  src="{{ABOUT_FOCUS_BLUR_SRC}}"
+                  alt=""
+                  aria-hidden="true"
+                  width="480"
+                  height="480"
+                  loading="lazy"
+                  decoding="async"
+                  class="absolute inset-0 w-full h-full object-cover rounded-xl transition-none pointer-events-none"
+                  style="filter: blur(18px); transform: scale(1.08) translateZ(0); transform-origin: center; opacity: 1; will-change: opacity; backface-visibility: hidden;"
+                />
+                <div id="sem-media-overlay" class="absolute inset-0 bg-gradient-to-b from-black/80 via-black/25 to-black/85 rounded-xl transition-opacity duration-150 pointer-events-none"></div>
+
+                <div
+                  id="sem-media-content"
+                  class="absolute inset-0 z-20 flex flex-col justify-between p-4 sm:p-7 md:p-9 overflow-y-auto no-scrollbar pointer-events-none opacity-0 transition-all duration-300 select-none"
+                >
+                  <div class="border-b border-white/10 pb-3">
+                    <h3 class="text-xs sm:text-sm md:text-base font-extrabold uppercase tracking-tight text-[#F5F2EB] max-w-xl">
+                      SOLVING REAL USER PROBLEMS WITH CLEAN, RESPONSIVE EXPERIENCES
+                    </h3>
+                  </div>
+
+                  <div class="flex-1 pointer-events-none min-h-[28px] sm:min-h-[110px] md:min-h-[170px]"></div>
+
+                  <div class="pt-4 border-t border-white/10 flex flex-col md:flex-row md:items-end justify-between gap-4">
+                    <div class="max-w-xl space-y-2">
+                      <p class="text-xs font-semibold text-neutral-300">BCA, Specialization in UI/UX Design</p>
+                      <p class="text-xs sm:text-sm font-normal leading-relaxed text-neutral-200">
+                        Combining UI/UX design thinking with frontend engineering—maintaining visual consistency, typography, spacing, and smooth navigation across every screen size.
+                      </p>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-3 shrink-0 pt-1 md:pt-0">
+                      <button type="button" onclick="window.openContactModal && window.openContactModal()" class="pointer-events-auto min-h-[44px] px-5 py-2.5 rounded-full bg-[#E0532C] text-white hover:bg-[#c84623] text-xs font-bold tracking-wider uppercase transition-all duration-200 inline-flex items-center gap-2">
+                        <span>HIRE / COLLABORATE</span>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                      </button>
+                      <a href="#services" class="pointer-events-auto min-h-[44px] inline-flex items-center px-5 py-2.5 rounded-full border border-neutral-500 hover:border-white text-white text-xs font-bold tracking-wider uppercase transition-all duration-200">
+                        SKILLS MATRIX
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <h2 class="flex items-center justify-center text-center gap-2 sm:gap-4 w-full relative z-10 pointer-events-none flex-col" style="will-change: transform; backface-visibility: hidden;">
+              <span id="sem-title-first" class="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black text-[#F5F2EB] uppercase tracking-tight transition-none drop-shadow-2xl" style="will-change: transform, opacity;">
+                ABOUT
+              </span>
+              <span id="sem-title-rest" class="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-serif italic font-normal text-[#E0532C] tracking-normal transition-none drop-shadow-2xl" style="will-change: transform, opacity;">
+                Shubham
+              </span>
+            </h2>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END: About Section -->
+
+    <!-- BEGIN: Experience & Education Section ("Where I've Been") -->
+    <section
+      class="relative w-full bg-[#09090A] text-[#F5F2EB] overflow-hidden md:overflow-visible"
+      data-purpose="experience-section"
+      id="experience"
+      aria-label="Education and Experience Timeline"
+    >
+      <div
+        id="exp-sticky-viewport"
+        class="w-full overflow-hidden bg-[#09090A] flex flex-col justify-between select-none"
+      >
+        <div class="absolute inset-0 pointer-events-none opacity-20" aria-hidden="true">
+          <div class="absolute inset-0" style="background-image: radial-gradient(rgba(245, 242, 235, 0.08) 1px, transparent 1px); background-size: 40px 40px;"></div>
+        </div>
+
+        <div class="hidden md:flex absolute inset-0 flex-col justify-around pointer-events-none overflow-hidden opacity-[0.035]" aria-hidden="true">
+          <div id="exp-ticker-top" class="whitespace-nowrap font-black uppercase text-[14vw] tracking-tighter will-change-transform leading-none">
+            UI/UX DESIGNER &amp; FRONTEND DEVELOPER &nbsp;&nbsp; DESIGN SYSTEMS &nbsp;&nbsp; UI/UX DESIGNER &amp; FRONTEND DEVELOPER &nbsp;&nbsp;
+          </div>
+          <div id="exp-ticker-bottom" class="whitespace-nowrap font-black uppercase text-[14vw] tracking-tighter will-change-transform leading-none">
+            CHANDIGARH UNIVERSITY &nbsp;&nbsp; SHIPFINEX DUBAI &nbsp;&nbsp; FIGMA &amp; REACT &nbsp;&nbsp; CHANDIGARH UNIVERSITY &nbsp;&nbsp;
+          </div>
+        </div>
+
+        <!-- Top Editorial HUD Bar (progress bar only, per screenshot cleanup) -->
+        <div class="relative z-30 w-full px-5 sm:px-6 md:px-14 pt-6 pb-4 flex items-center justify-end border-b border-white/[0.08] backdrop-blur-md bg-[#09090A]/80">
+          <div class="flex items-center gap-3 shrink-0">
+            <div class="w-20 sm:w-36 h-[2px] bg-white/10 rounded-full overflow-hidden">
+              <div id="exp-hud-progress" class="h-full w-full bg-[#E0532C] transition-transform duration-150"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Center Spatial / Swipeable Canvas -->
+        <div class="relative z-20 flex-1 w-full overflow-hidden flex items-center py-10 md:py-0">
+          <div
+            id="exp-horizontal-stage"
+            class="flex items-stretch md:items-center h-full will-change-transform transition-none"
+          >
+            <!-- INTRO PANEL -->
+            <div class="exp-panel flex-shrink-0 w-full md:w-[85vw] px-6 sm:px-10 md:px-16 lg:px-24 flex flex-col justify-center">
+              <div class="max-w-3xl">
+                <h2 class="text-4xl sm:text-7xl md:text-8xl lg:text-9xl font-black uppercase tracking-tight text-[#F5F2EB] leading-[0.88] mb-6 md:mb-8">
+                  WHERE<br><span class="font-serif italic font-normal text-[#E0532C] lowercase">i've</span> BEEN
+                </h2>
+                <p class="text-sm sm:text-lg md:text-xl text-neutral-300 leading-relaxed max-w-xl font-normal">
+                  From completing my BCA, specialization in UI/UX Design at Chandigarh University to designing fintech products at Shipfinex Dubai.
+                </p>
+              </div>
+            </div>
+
+            <!-- CHAPTER 01: EDUCATION -->
+            <div class="exp-panel relative flex-shrink-0 w-full md:w-[100vw] px-6 sm:px-10 md:px-16 lg:px-24 flex flex-col justify-center">
+              <div
+                class="hidden md:block exp-date-bg absolute -top-8 right-12 md:right-28 text-[12vw] md:text-[14vw] font-black uppercase text-white/[0.04] tracking-tighter select-none pointer-events-none will-change-transform"
+                data-parallax-factor="0.15"
+                aria-hidden="true"
+              >
+                2023 — 2026
+              </div>
+
+              <div class="relative z-10 max-w-4xl">
+                <div class="flex flex-wrap items-center gap-3 sm:gap-4 mb-4">
+                  <span class="font-mono text-xs font-semibold tracking-widest uppercase text-[#E0532C]">
+                    2023 — 2026
+                  </span>
+                  <span class="hidden sm:inline-block h-[1px] w-10 bg-white/20" aria-hidden="true"></span>
+                  <span class="font-mono text-xs font-bold tracking-widest uppercase text-white">
+                    CHANDIGARH UNIVERSITY &bull; MOHALI, PUNJAB
+                  </span>
+                </div>
+
+                <h3 class="text-3xl sm:text-6xl md:text-7xl lg:text-8xl font-black uppercase tracking-tight text-[#F5F2EB] leading-[0.94] mb-5 md:mb-6">
+                  BCA, SPECIALIZATION IN UI/UX DESIGN
+                </h3>
+
+                <p class="text-sm sm:text-base md:text-lg text-neutral-300 leading-relaxed max-w-2xl mb-6 md:mb-8">
+                  Earned a BCA, specialization in UI/UX Design at Chandigarh University, Gharuan — uniting human-centered design principles with responsive frontend engineering.
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 pt-6 border-t border-white/10 max-w-3xl">
+                  <div class="text-xs sm:text-sm text-neutral-200 font-medium leading-snug">User research, wireframing, prototyping &amp; usability testing</div>
+                  <div class="text-xs sm:text-sm text-neutral-200 font-medium leading-snug">Figma, Photoshop, Illustrator &amp; Sketch</div>
+                  <div class="text-xs sm:text-sm text-neutral-200 font-medium leading-snug">HTML5, CSS3, JavaScript, TypeScript, React &amp; Git/GitHub</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- CHAPTER 02: SHIPFINEX DUBAI -->
+            <div class="exp-panel relative flex-shrink-0 w-full md:w-[100vw] px-6 sm:px-10 md:px-16 lg:px-24 flex flex-col justify-center">
+              <div
+                class="hidden md:block exp-date-bg absolute -top-8 right-12 md:right-28 text-[11vw] md:text-[13vw] font-black uppercase text-white/[0.04] tracking-tighter select-none pointer-events-none will-change-transform"
+                data-parallax-factor="0.15"
+                aria-hidden="true"
+              >
+                SEP 25 — MAR 26
+              </div>
+
+              <div class="relative z-10 max-w-4xl">
+                <div class="flex flex-wrap items-center gap-3 sm:gap-4 mb-4">
+                  <span class="font-mono text-xs font-semibold tracking-widest uppercase text-[#E0532C]">
+                    SEP 2025 — MAR 2026
+                  </span>
+                  <span class="hidden sm:inline-block h-[1px] w-10 bg-white/20" aria-hidden="true"></span>
+                  <span class="font-mono text-xs font-bold tracking-widest uppercase text-white">
+                    SHIPFINEX DUBAI
+                  </span>
+                </div>
+
+                <h3 class="text-3xl sm:text-6xl md:text-7xl lg:text-8xl font-black uppercase tracking-tight text-[#F5F2EB] leading-[0.92] mb-5 md:mb-6">
+                  UI/UX DESIGNER &amp;<br>FRONTEND DEVELOPER
+                </h3>
+
+                <p class="text-sm sm:text-base md:text-lg text-neutral-300 leading-relaxed max-w-2xl mb-6 md:mb-8">
+                  Completed a 6-month UI/UX design internship at Shipfinex Dubai, a fintech company — translating complex business requirements into intuitive, visually consistent platform experiences.
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 pt-6 border-t border-white/10 max-w-3xl">
+                  <div class="text-xs sm:text-sm text-neutral-200 font-medium leading-snug">Designed interfaces prioritizing usability and visual consistency</div>
+                  <div class="text-xs sm:text-sm text-neutral-200 font-medium leading-snug">Wireframing, prototyping &amp; improvements from user feedback</div>
+                  <div class="text-xs sm:text-sm text-neutral-200 font-medium leading-snug">Recognized for punctuality, hard work &amp; inquisitive mindset</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Journey Navigation Bar -->
+        <div class="relative z-30 w-full px-5 sm:px-6 md:px-14 py-4 flex flex-wrap items-center justify-between gap-3 border-t border-white/[0.08] backdrop-blur-md bg-[#09090A]/80">
+          <div class="flex md:hidden items-center justify-between w-full gap-2">
+            <div class="flex items-center gap-2">
+              <button id="exp-mobile-prev" type="button" aria-label="Previous journey card" class="w-11 h-11 rounded-full border border-white/25 text-white flex items-center justify-center hover:border-[#E0532C] transition-colors">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 19l-7-7 7-7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <button id="exp-mobile-next" type="button" aria-label="Next journey card" class="w-11 h-11 rounded-full border border-white/25 text-white flex items-center justify-center hover:border-[#E0532C] transition-colors">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </div>
+            <div class="flex items-center" role="tablist" aria-label="Journey timeline slides">
+              <button type="button" role="tab" aria-selected="true" aria-label="Journey Overview" class="exp-mobile-dot w-11 h-11 flex items-center justify-center">
+                <span class="block h-2 w-6 rounded-full bg-[#E0532C] transition-all"></span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" aria-label="Education Chandigarh University" class="exp-mobile-dot w-11 h-11 flex items-center justify-center">
+                <span class="block h-2 w-2 rounded-full bg-white/30 transition-all"></span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" aria-label="Shipfinex Dubai Internship" class="exp-mobile-dot w-11 h-11 flex items-center justify-center">
+                <span class="block h-2 w-2 rounded-full bg-white/30 transition-all"></span>
+              </button>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2 sm:gap-3">
+            <button
+              type="button"
+              class="exp-jump-btn min-h-[44px] font-mono text-[11px] font-bold tracking-widest uppercase px-3.5 py-2 rounded-md border border-white/20 text-white bg-white/10 transition-all hover:bg-white/20"
+              data-target-progress="0.34"
+              data-slide-index="1"
+            >
+              EDUCATION ('23–'26)
+            </button>
+            <button
+              type="button"
+              class="exp-jump-btn min-h-[44px] font-mono text-[11px] font-bold tracking-widest uppercase px-3.5 py-2 rounded-md border border-white/10 text-neutral-400 hover:text-white transition-all hover:border-white/25"
+              data-target-progress="0.78"
+              data-slide-index="2"
+            >
+              SHIPFINEX DUBAI ('25–'26)
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END: Experience Section -->
+
+    <!-- BEGIN: Featured Work Section -->
+    <section class="max-w-[1400px] mx-auto px-5 sm:px-6 md:px-14 py-16 md:py-20" data-purpose="featured-projects" id="projects" aria-label="Featured Projects">
+      <div class="mb-8">
+        <h2 class="text-3xl md:text-5xl font-black uppercase tracking-tight text-[#141413]">
+          FEATURED WORK
+        </h2>
+      </div>
+
+      <div id="projects-content" class="w-full">
+        <div id="flex-carousel-container" class="rounded-3xl border border-[#DDD8CC] bg-[#EAE5D9] overflow-hidden shadow-inner h-[360px] sm:h-[480px] md:h-[560px] relative w-full">
+          {{FEATURED_PROJECTS_SSR}}
+        </div>
+
+        <div class="mt-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 px-1">
+          <div class="flex flex-wrap items-center gap-3">
+            <button id="flex-prev-btn" type="button" aria-label="Previous featured project" class="w-11 h-11 rounded-full border border-[#C9C3B6] bg-white hover:border-[#141413] hover:bg-[#141413] hover:text-white flex items-center justify-center transition-colors text-[#141413] shrink-0">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 19l-7-7 7-7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button id="flex-next-btn" type="button" aria-label="Next featured project" class="w-11 h-11 rounded-full border border-[#C9C3B6] bg-white hover:border-[#141413] hover:bg-[#141413] hover:text-white flex items-center justify-center transition-colors text-[#141413] shrink-0">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <span id="flex-active-title" class="ml-1 text-xs sm:text-sm font-bold text-[#141413] tracking-wide truncate max-w-[200px] sm:max-w-xs">EVify — EV Assistant</span>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between sm:justify-end gap-3">
+            <div id="flex-dots" class="flex items-center" role="tablist" aria-label="Featured project slides"></div>
+            <span id="flex-inspect-slot" class="inline-flex"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END: Featured Work Section -->
+
+    <!-- BEGIN: UI & Design Archive Section -->
+    <section class="max-w-[1400px] mx-auto px-5 sm:px-6 md:px-14 py-16" data-purpose="landing-pages-featured-projects" id="landing-pages" aria-label="Design and UI Archive">
+      <div class="mb-8">
+        <h2 class="text-3xl md:text-5xl font-black uppercase tracking-tight text-[#141413]">
+          DESIGN &amp; UI ARCHIVE
+        </h2>
+      </div>
+
+      <div id="works-wheel-stage-wrap" class="w-full relative overflow-hidden md:h-[600px]">
+        <div id="works-wheel-container" class="w-full h-full relative">
+          {{ARCHIVE_PROJECTS_SSR}}
+        </div>
+      </div>
+
+      <div class="mt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 px-1">
+        <div class="flex items-center gap-2.5">
+          <button id="works-wheel-prev-btn" type="button" aria-label="Previous archive project" class="w-11 h-11 rounded-full border border-[#C9C3B6] bg-white hover:border-[#141413] hover:bg-[#141413] hover:text-white flex items-center justify-center transition-colors text-[#141413] shrink-0">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 19l-7-7 7-7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button id="works-wheel-next-btn" type="button" aria-label="Next archive project" class="w-11 h-11 rounded-full border border-[#C9C3B6] bg-white hover:border-[#141413] hover:bg-[#141413] hover:text-white flex items-center justify-center transition-colors text-[#141413] shrink-0">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between sm:justify-end gap-3">
+          <div id="works-wheel-dots" class="flex items-center" role="tablist" aria-label="Archive project slides"></div>
+          <span id="works-wheel-inspect-slot" class="inline-flex"></span>
+        </div>
+      </div>
+    </section>
+    <!-- END: Design & UI Archive Section -->
+
+    <!-- BEGIN: Technical Skills Bento, 20 UI/UX Principles & Capabilities Section -->
+    <section class="max-w-[1400px] mx-auto px-5 sm:px-6 md:px-14 py-20" data-purpose="services-section" id="services" aria-label="Skills, UX Principles and Capabilities">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <h2 class="text-3xl md:text-5xl font-black uppercase tracking-tight text-[#141413] mb-4">
+          SKILLS &amp; CAPABILITIES
+        </h2>
+        <p class="text-sm sm:text-base font-normal leading-relaxed text-[#57554F]">
+          Bridging human-centered UI/UX research with responsive TypeScript &amp; React engineering.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
+        <div class="p-6 rounded-3xl bg-white border border-[#DDD8CC] hover:border-[#141413] transition-colors">
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <h3 class="text-base font-extrabold uppercase tracking-tight text-[#141413]">Design Tools</h3>
+            <span class="w-2 h-2 rounded-full bg-[#141413] shrink-0" aria-hidden="true"></span>
+          </div>
+          <div class="flex flex-wrap gap-1.5">
+            <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">Figma</span>
+            <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">Photoshop</span>
+            <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">Illustrator</span>
+            <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">Sketch</span>
+          </div>
+        </div>
+
+        <div class="p-6 rounded-3xl bg-white border border-[#DDD8CC] hover:border-[#141413] transition-colors">
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <h3 class="text-base font-extrabold uppercase tracking-tight text-[#141413]">Frontend Dev</h3>
+            <span class="w-2 h-2 rounded-full bg-[#141413] shrink-0" aria-hidden="true"></span>
+          </div>
+          <div class="flex flex-wrap gap-1.5">
+            <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">HTML5</span>
+            <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">CSS3</span>
+            <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">JavaScript</span>
+            <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">TypeScript</span>
+            <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">React</span>
+            <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">Responsive UI</span>
+          </div>
+        </div>
+
+        <div class="p-6 rounded-3xl bg-white border border-[#DDD8CC] hover:border-[#141413] transition-colors">
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <h3 class="text-base font-extrabold uppercase tracking-tight text-[#141413]">UI/UX Skills</h3>
+            <span class="w-2 h-2 rounded-full bg-[#141413] shrink-0" aria-hidden="true"></span>
+          </div>
+          <div class="flex flex-wrap gap-1.5">
+            <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">User Research</span>
+            <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">Wireframing</span>
+            <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">Prototyping</span>
+            <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">User Testing</span>
+            <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">Design Systems</span>
+            <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">Interaction Design</span>
+          </div>
+        </div>
+
+        <div class="p-6 rounded-3xl bg-[#141413] text-[#F5F2EB] border border-[#141413]">
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <h3 class="text-base font-extrabold uppercase tracking-tight text-white">Delivery &amp; Collaboration</h3>
+            <span class="w-2 h-2 rounded-full bg-[#E0532C] shrink-0" aria-hidden="true"></span>
+          </div>
+          <div class="flex flex-wrap gap-1.5">
+            <span class="px-2.5 py-1 rounded-full bg-white/10 font-mono text-xs text-white">Git &amp; GitHub</span>
+            <span class="px-2.5 py-1 rounded-full bg-white/10 font-mono text-xs text-white">Problem Solving</span>
+            <span class="px-2.5 py-1 rounded-full bg-white/10 font-mono text-xs text-white">Creative Thinking</span>
+            <span class="px-2.5 py-1 rounded-full bg-white/10 font-mono text-xs text-white">Project Management</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive 20 UI/UX Principles Showcase (Pre-rendered in HTML for no-JS & SEO) -->
+      <div class="rounded-3xl bg-white border border-[#DDD8CC] p-6 sm:p-8 md:p-10 mb-12">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-6 border-b border-[#DDD8CC]">
+          <div>
+            <h3 class="text-xl sm:text-3xl font-black tracking-tight text-[#141413]">
+              Good UI looks beautiful; <span class="font-serif italic font-normal text-[#BC3C18]">good UX makes it easy to use.</span>
+            </h3>
+          </div>
+
+          <div role="tablist" aria-label="UI/UX Design Principle Categories" class="flex flex-wrap gap-2">
+            <button type="button" role="tab" aria-selected="true" aria-controls="ux-panel-0" id="ux-tab-0" onclick="window.switchUxPillar && window.switchUxPillar(0)" class="min-h-[44px] px-4 py-2 rounded-full bg-[#141413] text-white font-mono text-xs font-semibold transition-colors">
+              Clarity &amp; Hierarchy
+            </button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="ux-panel-1" id="ux-tab-1" onclick="window.switchUxPillar && window.switchUxPillar(1)" class="min-h-[44px] px-4 py-2 rounded-full border border-[#DDD8CC] bg-[#F5F2EB] text-[#141413] hover:border-[#141413] font-mono text-xs font-semibold transition-colors">
+              Ergonomics &amp; Affordance
+            </button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="ux-panel-2" id="ux-tab-2" onclick="window.switchUxPillar && window.switchUxPillar(2)" class="min-h-[44px] px-4 py-2 rounded-full border border-[#DDD8CC] bg-[#F5F2EB] text-[#141413] hover:border-[#141413] font-mono text-xs font-semibold transition-colors">
+              Consistency &amp; Layout
+            </button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="ux-panel-3" id="ux-tab-3" onclick="window.switchUxPillar && window.switchUxPillar(3)" class="min-h-[44px] px-4 py-2 rounded-full border border-[#DDD8CC] bg-[#F5F2EB] text-[#141413] hover:border-[#141413] font-mono text-xs font-semibold transition-colors">
+              Accessibility &amp; Safety
+            </button>
+          </div>
+        </div>
+
+        <div id="ux-panel-0" role="tabpanel" aria-labelledby="ux-tab-0" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 pt-6">
+          <div class="p-4 rounded-2xl bg-[#F5F2EB] border border-[#DDD8CC]"><h4 class="text-sm font-extrabold text-[#141413] mb-1">Simplicity</h4><p class="text-xs text-[#57554F] leading-relaxed">Keep designs clean and easy to understand.</p></div>
+          <div class="p-4 rounded-2xl bg-[#F5F2EB] border border-[#DDD8CC]"><h4 class="text-sm font-extrabold text-[#141413] mb-1">Visual Hierarchy</h4><p class="text-xs text-[#57554F] leading-relaxed">Highlight the most important elements.</p></div>
+          <div class="p-4 rounded-2xl bg-[#F5F2EB] border border-[#DDD8CC]"><h4 class="text-sm font-extrabold text-[#141413] mb-1">Visibility</h4><p class="text-xs text-[#57554F] leading-relaxed">Keep important options easy to find.</p></div>
+          <div class="p-4 rounded-2xl bg-[#F5F2EB] border border-[#DDD8CC]"><h4 class="text-sm font-extrabold text-[#141413] mb-1">Contrast</h4><p class="text-xs text-[#57554F] leading-relaxed">Make important elements stand out.</p></div>
+          <div class="p-4 rounded-2xl bg-[#F5F2EB] border border-[#DDD8CC]"><h4 class="text-sm font-extrabold text-[#141413] mb-1">Typography</h4><p class="text-xs text-[#57554F] leading-relaxed">Use readable fonts and sizes.</p></div>
+        </div>
+
+        <div id="ux-panel-1" role="tabpanel" aria-labelledby="ux-tab-1" hidden class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 pt-6">
+          <div class="p-4 rounded-2xl bg-[#F5F2EB] border border-[#DDD8CC]"><h4 class="text-sm font-extrabold text-[#141413] mb-1">User-Centered Design</h4><p class="text-xs text-[#57554F] leading-relaxed">Design according to user needs.</p></div>
+          <div class="p-4 rounded-2xl bg-[#F5F2EB] border border-[#DDD8CC]"><h4 class="text-sm font-extrabold text-[#141413] mb-1">Affordance</h4><p class="text-xs text-[#57554F] leading-relaxed">Make elements look how they function.</p></div>
+          <div class="p-4 rounded-2xl bg-[#F5F2EB] border border-[#DDD8CC]"><h4 class="text-sm font-extrabold text-[#141413] mb-1">Usability</h4><p class="text-xs text-[#57554F] leading-relaxed">Make products easy to use.</p></div>
+          <div class="p-4 rounded-2xl bg-[#F5F2EB] border border-[#DDD8CC]"><h4 class="text-sm font-extrabold text-[#141413] mb-1">Learnability</h4><p class="text-xs text-[#57554F] leading-relaxed">Make interfaces easy to learn.</p></div>
+          <div class="p-4 rounded-2xl bg-[#F5F2EB] border border-[#DDD8CC]"><h4 class="text-sm font-extrabold text-[#141413] mb-1">Fitts's Law</h4><p class="text-xs text-[#57554F] leading-relaxed">Make important clickable targets easy to reach.</p></div>
+        </div>
+
+        <div id="ux-panel-2" role="tabpanel" aria-labelledby="ux-tab-2" hidden class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 pt-6">
+          <div class="p-4 rounded-2xl bg-[#F5F2EB] border border-[#DDD8CC]"><h4 class="text-sm font-extrabold text-[#141413] mb-1">Consistency</h4><p class="text-xs text-[#57554F] leading-relaxed">Maintain the same styles and patterns.</p></div>
+          <div class="p-4 rounded-2xl bg-[#F5F2EB] border border-[#DDD8CC]"><h4 class="text-sm font-extrabold text-[#141413] mb-1">Consistency &amp; Standards</h4><p class="text-xs text-[#57554F] leading-relaxed">Follow familiar design patterns.</p></div>
+          <div class="p-4 rounded-2xl bg-[#F5F2EB] border border-[#DDD8CC]"><h4 class="text-sm font-extrabold text-[#141413] mb-1">Recognition Over Recall</h4><p class="text-xs text-[#57554F] leading-relaxed">Show options instead of making users remember.</p></div>
+          <div class="p-4 rounded-2xl bg-[#F5F2EB] border border-[#DDD8CC]"><h4 class="text-sm font-extrabold text-[#141413] mb-1">Proximity</h4><p class="text-xs text-[#57554F] leading-relaxed">Keep related elements together.</p></div>
+          <div class="p-4 rounded-2xl bg-[#F5F2EB] border border-[#DDD8CC]"><h4 class="text-sm font-extrabold text-[#141413] mb-1">Alignment</h4><p class="text-xs text-[#57554F] leading-relaxed">Arrange elements neatly.</p></div>
+          <div class="p-4 rounded-2xl bg-[#F5F2EB] border border-[#DDD8CC]"><h4 class="text-sm font-extrabold text-[#141413] mb-1">Whitespace</h4><p class="text-xs text-[#57554F] leading-relaxed">Give elements enough breathing space.</p></div>
+        </div>
+
+        <div id="ux-panel-3" role="tabpanel" aria-labelledby="ux-tab-3" hidden class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-6">
+          <div class="p-4 rounded-2xl bg-[#F5F2EB] border border-[#DDD8CC]"><h4 class="text-sm font-extrabold text-[#141413] mb-1">Accessibility</h4><p class="text-xs text-[#57554F] leading-relaxed">Make designs usable for everyone.</p></div>
+          <div class="p-4 rounded-2xl bg-[#F5F2EB] border border-[#DDD8CC]"><h4 class="text-sm font-extrabold text-[#141413] mb-1">Feedback</h4><p class="text-xs text-[#57554F] leading-relaxed">Show users when an action is completed.</p></div>
+          <div class="p-4 rounded-2xl bg-[#F5F2EB] border border-[#DDD8CC]"><h4 class="text-sm font-extrabold text-[#141413] mb-1">Flexibility</h4><p class="text-xs text-[#57554F] leading-relaxed">Support different user needs.</p></div>
+          <div class="p-4 rounded-2xl bg-[#F5F2EB] border border-[#DDD8CC]"><h4 class="text-sm font-extrabold text-[#141413] mb-1">Error Prevention</h4><p class="text-xs text-[#57554F] leading-relaxed">Prevent mistakes before they happen.</p></div>
+        </div>
+      </div>
+
+      <!-- Interactive Capabilities Accordion -->
+      <div class="max-w-4xl mx-auto flex flex-col space-y-4">
+        <div id="service-0" class="accordion-item w-full flex flex-col px-5 sm:px-6 py-4 rounded-3xl border border-[#DDD8CC] bg-white hover:border-[#141413] transition-all">
+          <button type="button" onclick="window.toggleService && window.toggleService(0)" aria-expanded="false" aria-controls="service-panel-0" class="w-full min-h-[48px] flex items-center justify-between text-left gap-4">
+            <span class="item-title text-xs sm:text-sm font-bold tracking-widest uppercase text-[#141413] text-left">UI/UX &amp; PRODUCT DESIGN</span>
+            <span class="item-icon w-9 h-9 rounded-full border border-[#DDD8CC] flex items-center justify-center transition-transform shrink-0" aria-hidden="true">
+              <svg class="w-4 h-4 text-[#141413]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            </span>
+          </button>
+          <div id="service-panel-0" class="accordion-content">
+            <p class="text-sm text-neutral-700 leading-relaxed max-w-2xl mb-4">
+              User research, wireframing, clear multi-screen user flows, interactive prototyping, and usability testing. Solving real user problems with mobile-first clarity.
+            </p>
+            <div class="flex items-center justify-end border-t border-[#DDD8CC] pt-3">
+              <button type="button" onclick="window.bookSpecificService && window.bookSpecificService('UI/UX & Product Design')" class="min-h-[44px] px-3 py-1 text-xs font-bold text-[#BC3C18] underline hover:text-[#141413]">INQUIRE ↗</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="service-1" class="accordion-item w-full flex flex-col px-5 sm:px-6 py-4 rounded-3xl border border-[#DDD8CC] bg-white hover:border-[#141413] transition-all">
+          <button type="button" onclick="window.toggleService && window.toggleService(1)" aria-expanded="false" aria-controls="service-panel-1" class="w-full min-h-[48px] flex items-center justify-between text-left gap-4">
+            <span class="item-title text-xs sm:text-sm font-bold tracking-widest uppercase text-[#141413] text-left">DESIGN SYSTEMS &amp; INTERACTION</span>
+            <span class="item-icon w-9 h-9 rounded-full border border-[#DDD8CC] flex items-center justify-center transition-transform shrink-0" aria-hidden="true">
+              <svg class="w-4 h-4 text-[#141413]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            </span>
+          </button>
+          <div id="service-panel-1" class="accordion-content">
+            <p class="text-sm text-neutral-700 leading-relaxed max-w-2xl mb-4">
+              Reusable UI components, consistent spacing, color &amp; typography scales, and smooth interactive states built for scalable multi-screen experiences.
+            </p>
+            <div class="flex items-center justify-end border-t border-[#DDD8CC] pt-3">
+              <button type="button" onclick="window.bookSpecificService && window.bookSpecificService('Design Systems')" class="min-h-[44px] px-3 py-1 text-xs font-bold text-[#BC3C18] underline hover:text-[#141413]">INQUIRE ↗</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="service-2" class="accordion-item active w-full flex flex-col px-5 sm:px-6 py-4 rounded-3xl bg-[#141413] text-[#F5F2EB] shadow-xl transition-all">
+          <button type="button" onclick="window.toggleService && window.toggleService(2)" aria-expanded="true" aria-controls="service-panel-2" class="w-full min-h-[48px] flex items-center justify-between text-left gap-4">
+            <span class="item-title text-xs sm:text-sm font-bold tracking-widest uppercase text-white text-left">FRONTEND DEVELOPMENT (REACT &amp; TYPESCRIPT)</span>
+            <span class="item-icon w-9 h-9 rounded-full border border-neutral-700 flex items-center justify-center transition-transform rotate-180 shrink-0" aria-hidden="true">
+              <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            </span>
+          </button>
+          <div id="service-panel-2" class="accordion-content">
+            <p class="text-sm text-neutral-300 leading-relaxed max-w-2xl mb-4">
+              Mobile-first, accessible web applications built with clean HTML5, CSS3, JavaScript, TypeScript, and React—bringing smooth navigation and intuitive interactions to every screen size.
+            </p>
+            <div class="flex items-center justify-end border-t border-neutral-800 pt-3">
+              <button type="button" onclick="window.bookSpecificService && window.bookSpecificService('Frontend Development')" class="min-h-[44px] px-3 py-1 text-xs font-bold underline text-[#E0532C] hover:text-white">INQUIRE ↗</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- END: Skills & Capabilities Section -->
+  </main>
+
+  <!-- BEGIN: Contact / Let's Talk Footer -->
+  <footer class="w-full bg-[#0E0E0D] text-[#F5F2EB] pt-20 safe-bottom-pad mt-12" data-purpose="footer-section" id="contact" aria-label="Contact and Footer">
+    <div class="max-w-[1400px] mx-auto px-5 sm:px-6 md:px-14 flex flex-col items-center">
+      <div class="w-full text-center py-4 md:py-8 footer-reveal-item footer-delay-1">
+        <button type="button" onclick="window.openContactModal && window.openContactModal()" class="min-h-[44px] footer-callout-clamp font-black uppercase leading-none tracking-tight footer-metallic-title select-none cursor-pointer">
+          LET'S TALK
+        </button>
+      </div>
+
+      <p class="footer-reveal-item footer-delay-2 text-xs sm:text-sm text-neutral-300 text-center">
+        Ludhiana, Punjab, India &bull; Willing to relocate
+      </p>
+
+      <div class="flex flex-wrap items-center justify-center gap-3.5 mt-8 mb-16 max-w-3xl">
+        <a class="footer-reveal-item footer-delay-2 min-h-[44px] inline-flex items-center px-5 py-2.5 rounded-full border border-neutral-700 hover:border-[#E0532C] font-mono text-xs font-medium tracking-wider uppercase transition text-neutral-200 hover:text-white" href="https://github.com/helloshubhamtiwari" target="_blank" rel="noopener noreferrer">
+          GITHUB
+        </a>
+        <a class="footer-reveal-item footer-delay-3 min-h-[44px] inline-flex items-center px-5 py-2.5 rounded-full border border-neutral-700 hover:border-[#E0532C] font-mono text-xs font-medium tracking-wider uppercase transition text-neutral-200 hover:text-white" href="https://www.linkedin.com/in/shubamtiwari-dev" target="_blank" rel="noopener noreferrer">
+          LINKEDIN
+        </a>
+        <button type="button" onclick="window.copyContactEmail && window.copyContactEmail(this)" class="footer-reveal-item footer-delay-4 min-h-[44px] inline-flex items-center px-5 py-2.5 rounded-full border border-neutral-700 hover:border-white font-mono text-xs font-medium tracking-wider transition text-neutral-200 hover:text-white">
+          Shubhamtiwariinbox@gmail.com
+        </button>
+        <span id="footer-resume-slot" class="footer-reveal-item footer-delay-5 inline-flex">
+          <a href="{{RESUME_LINK}}" target="_blank" rel="noopener noreferrer" class="min-h-[44px] inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-neutral-500 hover:border-white text-white font-mono text-xs font-medium tracking-wider uppercase transition whitespace-nowrap">Download Resume</a>
+        </span>
+        <button type="button" onclick="window.openContactModal && window.openContactModal()" class="footer-reveal-item footer-delay-6 min-h-[44px] inline-flex items-center px-7 py-2.5 rounded-full bg-[#E0532C] text-white hover:bg-[#c84623] text-xs font-bold tracking-wider uppercase transition">
+          CONTACT ME ↗
+        </button>
+      </div>
+
+      <div class="w-full pt-8 border-t border-neutral-800 flex flex-col md:flex-row items-center justify-between font-mono text-[11px] tracking-widest uppercase text-neutral-400 font-semibold gap-4 text-center">
+        <div class="footer-reveal-item footer-delay-7">&copy; <span id="copyright-year">2026</span> SHUBHAM TIWARI. ALL RIGHTS RESERVED</div>
+        <div class="footer-reveal-item footer-delay-7 flex flex-wrap items-center justify-center gap-4">
+          <span>UI/UX DESIGNER &amp; FRONTEND DEVELOPER</span>
+          <button
+            id="lite-mode-toggle"
+            type="button"
+            aria-pressed="false"
+            title="Toggle lightweight 2D mode for slow connections or battery saving"
+            class="min-h-[44px] px-3 py-1 rounded-full border border-neutral-700 hover:border-neutral-400 text-neutral-300 hover:text-white font-mono text-[10px] tracking-wider uppercase transition-colors"
+          >
+            Lite mode: Off
+          </button>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- END: Contact / Let's Talk Footer -->
+
+  <!-- MODAL: Project Detail Modal -->
+  <div id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-title" onclick="if(event.target === this && window.closeProjectModal) window.closeProjectModal()" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-md opacity-0 pointer-events-none flex items-end sm:items-center justify-center p-3 sm:p-4">
+    <div id="project-modal-card" class="bg-[#F5F2EB] rounded-[28px] sm:rounded-[32px] max-w-2xl w-full max-vh-modal overflow-y-auto overscroll-contain no-scrollbar p-5 sm:p-8 md:p-9 shadow-2xl border border-[#DDD8CC] opacity-0 scale-[0.94] translate-y-4 relative">
+      <div class="relative text-center pb-4 mb-6 border-b border-[#DDD8CC] pr-12 pl-12">
+        <h3 id="modal-project-title" class="text-xl sm:text-3xl font-black uppercase text-[#141413] tracking-tight">PROJECT TITLE</h3>
+        <p id="modal-project-category" class="text-xs sm:text-sm text-[#57554F] mt-1"></p>
+        <button id="project-modal-close" type="button" onclick="window.closeProjectModal && window.closeProjectModal()" class="absolute right-0 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full border border-[#C9C3B6] flex items-center justify-center text-[#141413] hover:border-[#141413] hover:bg-white transition-colors" aria-label="Close project details modal">✕</button>
+      </div>
+      <div id="modal-project-body" class="space-y-5 text-sm text-neutral-700"></div>
+    </div>
+  </div>
+
+  <!-- MODAL: Contact Form Modal -->
+  <div id="contact-modal" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title" onclick="if(event.target === this && window.closeContactModal) window.closeContactModal()" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-md opacity-0 pointer-events-none transition-opacity duration-300 flex items-end sm:items-center justify-center p-3 sm:p-4">
+    <div id="contact-modal-card" class="bg-[#F5F2EB] rounded-3xl max-w-lg w-full max-vh-modal overflow-y-auto overscroll-contain p-5 sm:p-6 md:p-8 shadow-2xl border border-[#DDD8CC] transform scale-95 transition-transform duration-300">
+      <div class="flex justify-between items-center border-b border-[#DDD8CC] pb-4 mb-6">
+        <div>
+          <h3 id="contact-modal-title" class="text-xl font-black uppercase text-[#141413]">MESSAGE SHUBHAM</h3>
+        </div>
+        <button id="contact-modal-close" type="button" onclick="window.closeContactModal && window.closeContactModal()" aria-label="Close contact dialog" class="w-11 h-11 rounded-full border border-[#C9C3B6] flex items-center justify-center text-[#141413] hover:border-[#141413] hover:bg-white transition-colors shrink-0">✕</button>
+      </div>
+
+      <form id="contact-form" novalidate class="space-y-4">
+        <div>
+          <label for="contact-name" class="block font-mono text-[11px] font-bold uppercase tracking-wider text-[#141413] mb-1">Your Name <span class="text-[#BC3C18]">*</span></label>
+          <input type="text" id="contact-name" required autocomplete="name" placeholder="Alex Morgan" class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-[#DDD8CC] bg-white focus:border-[#E0532C] text-base">
+          <p id="err-contact-name" class="hidden mt-1 text-xs font-medium text-[#C03818]" role="alert"></p>
+        </div>
+        <div>
+          <label for="contact-email" class="block font-mono text-[11px] font-bold uppercase tracking-wider text-[#141413] mb-1">Email Address <span class="text-[#BC3C18]">*</span></label>
+          <input type="email" id="contact-email" required autocomplete="email" placeholder="alex@company.com" class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-[#DDD8CC] bg-white focus:border-[#E0532C] text-base">
+          <p id="err-contact-email" class="hidden mt-1 text-xs font-medium text-[#C03818]" role="alert"></p>
+        </div>
+        <div>
+          <label for="contact-service" class="block font-mono text-[11px] font-bold uppercase tracking-wider text-[#141413] mb-1">Opportunity / Scope</label>
+          <select id="contact-service" class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-[#DDD8CC] focus:border-[#E0532C] text-base bg-white">
+            <option value="Full-Time UI/UX or Frontend Role">Full-Time UI/UX or Frontend Role</option>
+            <option value="UI/UX &amp; Product Design">UI/UX &amp; Product Design</option>
+            <option value="Design Systems">Design Systems &amp; Prototyping</option>
+            <option value="Frontend Development">Frontend Development (React / TypeScript)</option>
+            <option value="Other / Collaboration">Other / Freelance Collaboration</option>
+          </select>
+        </div>
+        <div>
+          <label for="contact-message" class="block font-mono text-[11px] font-bold uppercase tracking-wider text-[#141413] mb-1">Message <span class="text-[#BC3C18]">*</span></label>
+          <textarea id="contact-message" rows="3" required placeholder="Tell me about the role, project, or timeline..." class="w-full px-4 py-2.5 rounded-xl border border-[#DDD8CC] bg-white focus:border-[#E0532C] text-base"></textarea>
+          <p id="err-contact-message" class="hidden mt-1 text-xs font-medium text-[#C03818]" role="alert"></p>
+        </div>
+
+        <div id="contact-form-status" class="hidden p-3 rounded-xl text-xs font-medium" role="status" aria-live="polite"></div>
+
+        <div class="flex flex-col sm:flex-row gap-2.5 pt-1">
+          <button id="contact-submit-btn" type="submit" class="flex-1 min-h-[48px] py-3 px-4 bg-[#141413] text-white rounded-xl text-xs font-bold tracking-widest uppercase hover:bg-[#E0532C] transition">
+            OPEN EMAIL APP ↗
+          </button>
+          <button type="button" onclick="window.copyContactEmail && window.copyContactEmail(this)" class="min-h-[48px] py-3 px-4 rounded-xl border border-[#C9C3B6] bg-white hover:border-[#141413] font-mono text-xs font-bold uppercase text-[#141413] transition">
+            COPY EMAIL
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Runtime Config + Deferred ESM App Entry -->
+  {{PORTFOLIO_CONFIG_SCRIPT}}
+  <script type="module" src="{{MAIN_JS_HREF}}"></script>
+</body>
+</html>

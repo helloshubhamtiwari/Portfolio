@@ -1,0 +1,2382 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+
+  <title>Shubham Tiwari — UI/UX Designer &amp; Frontend Developer</title>
+  <meta name="description" content="Portfolio of Shubham Tiwari, a UI/UX Designer & Frontend Developer specializing in mobile-first design systems, Figma, TypeScript, and React. Available for freelance and full-time roles.">
+  <meta name="author" content="Shubham Tiwari">
+  <meta name="theme-color" content="#F5F2EB">
+
+  <!-- Open Graph / LinkedIn & WhatsApp Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shubham Tiwari — UI/UX Designer &amp; Frontend Developer">
+  <meta property="og:description" content="Mobile-first UI/UX Designer & Frontend Developer crafting clean, accessible digital products with Figma, Design Systems, TypeScript, and React.">
+  <meta property="og:image" content="assets/og-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Shubham Tiwari — UI/UX Designer & Frontend Developer Portfolio">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shubham Tiwari — UI/UX Designer &amp; Frontend Developer">
+  <meta name="twitter:description" content="Mobile-first UI/UX Designer & Frontend Developer crafting clean, accessible digital products with Figma, TypeScript, and React.">
+  <meta name="twitter:image" content="assets/og-preview.jpg">
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23141413'/%3E%3Ctext x='28' y='43' text-anchor='middle' fill='%23F5F2EB' font-family='system-ui,sans-serif' font-size='28' font-weight='900'%3EST%3C/text%3E%3Ccircle cx='50' cy='41' r='5' fill='%23E0532C'/%3E%3C/svg%3E">
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Shubham Tiwari",
+    "jobTitle": "UI/UX Designer & Frontend Developer",
+    "email": "mailto:Shubhamtiwariinbox@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Ludhiana",
+      "addressRegion": "Punjab",
+      "addressCountry": "IN"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Chandigarh University"
+    },
+    "sameAs": [
+      "https://github.com/helloshubhamtiwari",
+      "https://www.linkedin.com/in/shubamtiwari-dev"
+    ]
+  }
+  </script>
+
+  <!-- Tailwind CSS v3 -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+            serif: ['"Instrument Serif"', 'Georgia', 'serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            brand: {
+              paper: '#F5F2EB',
+              obsidian: '#0E0E0D',
+              ink: '#141413',
+              accent: '#E0532C',
+              muted: '#57554F',
+              border: '#DDD8CC'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Typography & Stylesheet -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="FlexCarousel.css">
+  <style>
+    :root {
+      --bg-paper: #F5F2EB;
+      --bg-obsidian: #0E0E0D;
+      --ink-dark: #141413;
+      --accent-vermilion: #E0532C;
+    }
+
+    html,
+    body {
+      max-width: 100%;
+      overflow-x: clip;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-paper);
+      color: var(--ink-dark);
+      padding-left: env(safe-area-inset-left);
+      padding-right: env(safe-area-inset-right);
+    }
+
+    ::selection {
+      background: var(--accent-vermilion);
+      color: #fff;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent-vermilion);
+      outline-offset: 3px;
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Tooltip support for disabled Resume buttons */
+    .resume-btn-disabled {
+      position: relative;
+      opacity: 0.58;
+      cursor: not-allowed;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .resume-btn-disabled:hover::after,
+      .resume-btn-disabled:focus-visible::after {
+        content: attr(data-tooltip);
+        position: absolute;
+        left: 50%;
+        bottom: calc(100% + 8px);
+        transform: translateX(-50%);
+        background: #141413;
+        color: #F5F2EB;
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        padding: 4px 10px;
+        border-radius: 9999px;
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 10px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        white-space: nowrap;
+        pointer-events: none;
+        z-index: 60;
+      }
+    }
+
+    /* Safe area utilities */
+    .safe-top-pad {
+      padding-top: max(1.5rem, env(safe-area-inset-top));
+    }
+    .safe-bottom-pad {
+      padding-bottom: max(3rem, env(safe-area-inset-bottom));
+    }
+    .safe-drawer-pad {
+      padding-top: max(2rem, env(safe-area-inset-top));
+      padding-bottom: max(2rem, env(safe-area-inset-bottom));
+      padding-right: max(2rem, env(safe-area-inset-right));
+    }
+
+    /* ============================================================
+       EXPERIENCE HORIZONTAL SPATIAL CANVAS
+       ============================================================ */
+    #experience {
+      height: auto;
+    }
+    #exp-sticky-viewport {
+      position: relative;
+      height: auto;
+    }
+    @media (min-width: 768px) {
+      #experience {
+        height: 280svh;
+      }
+      #exp-sticky-viewport {
+        position: sticky;
+        top: 0;
+        height: 100dvh;
+      }
+    }
+    #exp-horizontal-stage {
+      will-change: transform;
+      transform: translate3d(0, 0, 0);
+      touch-action: pan-y;
+    }
+    .exp-panel {
+      will-change: transform, opacity;
+    }
+    .exp-date-bg {
+      will-change: transform;
+    }
+    @keyframes expLivingFlow {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(100%); }
+    }
+    .exp-living-flow {
+      animation: expLivingFlow 4.5s ease-in-out infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #experience {
+        height: auto !important;
+      }
+      #exp-sticky-viewport {
+        position: relative !important;
+        height: auto !important;
+        overflow: visible !important;
+      }
+      #exp-horizontal-stage {
+        flex-direction: column !important;
+        width: 100% !important;
+        transform: none !important;
+        transition: none !important;
+      }
+      .exp-panel {
+        width: 100% !important;
+        padding-top: 3.5rem !important;
+        padding-bottom: 3.5rem !important;
+      }
+      .exp-living-flow {
+        animation: none !important;
+      }
+    }
+
+    #project-modal {
+      transition: opacity 380ms cubic-bezier(0.16, 1, 0.3, 1), backdrop-filter 380ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    #project-modal-card {
+      transition: transform 440ms cubic-bezier(0.16, 1, 0.3, 1), opacity 360ms cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: transform, opacity;
+      transform: translate3d(0, 0, 0);
+    }
+
+    /* ============================================================
+       EDITORIAL HERO KINETIC REVEAL & CLAMP TYPOGRAPHY
+       ============================================================ */
+    .hero-headline-clamp {
+      font-size: clamp(2.15rem, 10vw, 9rem);
+    }
+
+    .hero-char-mask {
+      display: inline-block;
+      overflow: hidden;
+      vertical-align: bottom;
+      padding-bottom: 0.08em;
+      margin-bottom: -0.08em;
+    }
+
+    .hero-char {
+      display: inline-block;
+      opacity: 0;
+      filter: blur(12px);
+      transform: translate3d(0, 110%, 0);
+      transition: transform 0.95s cubic-bezier(0.16, 1, 0.3, 1),
+                  filter 0.9s cubic-bezier(0.16, 1, 0.3, 1),
+                  opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+      transition-delay: var(--char-delay, 0ms);
+      will-change: transform, filter, opacity;
+    }
+
+    #home.hero-active .hero-char {
+      opacity: 1;
+      filter: blur(0px);
+      transform: translate3d(0, 0, 0);
+    }
+
+    .hero-explore-shadow {
+      text-shadow: 0 14px 28px rgba(20, 20, 19, 0.14);
+    }
+
+    .hero-fade-title {
+      display: inline-block;
+      background: linear-gradient(180deg, #141413 0%, #3E3D3A 38%, #8E8C86 68%, #CCC8BE 88%, rgba(245, 242, 235, 0) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-portrait-reveal {
+      opacity: 0;
+      filter: blur(10px);
+      transform: translate3d(0, 38px, 0) scale(0.96);
+      transition: transform 1.15s cubic-bezier(0.16, 1, 0.3, 1) 0.18s,
+                  filter 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.18s,
+                  opacity 1s cubic-bezier(0.16, 1, 0.3, 1) 0.18s;
+      will-change: transform, filter, opacity;
+    }
+
+    #home.hero-active .hero-portrait-reveal {
+      opacity: 1;
+      filter: blur(0px);
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+
+    .hero-reveal-item {
+      opacity: 0;
+      filter: blur(10px);
+      transform: translate3d(0, 24px, 0);
+      transition: transform 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+                  filter 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+                  opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+      transition-delay: var(--hero-delay, 0ms);
+      will-change: transform, filter, opacity;
+    }
+
+    #home.hero-active .hero-reveal-item {
+      opacity: 1;
+      filter: blur(0px);
+      transform: translate3d(0, 0, 0);
+    }
+
+    .hero-line-expand {
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.42s;
+    }
+
+    #home.hero-active .hero-line-expand {
+      transform: scaleX(1);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-char,
+      .hero-portrait-reveal,
+      .hero-reveal-item,
+      .hero-line-expand {
+        opacity: 1 !important;
+        filter: none !important;
+        transform: none !important;
+        transition: none !important;
+      }
+    }
+
+    .hero-portrait-mask {
+      mask-image: linear-gradient(to bottom, black 74%, transparent 100%);
+      -webkit-mask-image: linear-gradient(to bottom, black 74%, transparent 100%);
+    }
+
+    .footer-metallic-title {
+      background: linear-gradient(180deg, #F5F2EB 0%, #B8B2A6 55%, #55534D 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      transition: filter 0.3s ease;
+    }
+
+    .circle-btn {
+      border: 1px solid #C9C3B6;
+      border-radius: 9999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease, background-color 0.25s ease;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .footer-metallic-title:hover {
+        filter: brightness(1.15);
+      }
+      .circle-btn:hover {
+        border-color: #141413;
+        transform: scale(1.06);
+        background-color: #EAE5D9;
+      }
+    }
+
+    @media (hover: none) {
+      *,
+      *::before,
+      *::after {
+        cursor: auto !important;
+      }
+      .touch-always-arrow {
+        opacity: 1 !important;
+      }
+      .circle-btn:hover,
+      .footer-metallic-title:hover {
+        transform: none;
+        filter: none;
+      }
+    }
+
+    /* Accordion transition styles */
+    .accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease, margin 0.3s ease;
+      opacity: 0;
+    }
+    .accordion-item.active .accordion-content {
+      max-height: 320px;
+      opacity: 1;
+      margin-top: 1rem;
+    }
+
+    /* ============================================================
+       FOOTER TEXT BLURRY-UPWARD REVEAL ANIMATION
+       ============================================================ */
+    .footer-reveal-item {
+      opacity: 0;
+      transform: translateY(42px);
+      filter: blur(14px);
+      transition: transform 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+                  filter 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+                  opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: transform, filter, opacity;
+    }
+
+    #contact.footer-section-active .footer-reveal-item {
+      opacity: 1;
+      transform: translateY(0);
+      filter: blur(0px);
+    }
+
+    #contact.footer-section-active .footer-delay-1 { transition-delay: 0.05s; }
+    #contact.footer-section-active .footer-delay-2 { transition-delay: 0.15s; }
+    #contact.footer-section-active .footer-delay-3 { transition-delay: 0.20s; }
+    #contact.footer-section-active .footer-delay-4 { transition-delay: 0.25s; }
+    #contact.footer-section-active .footer-delay-5 { transition-delay: 0.30s; }
+    #contact.footer-section-active .footer-delay-6 { transition-delay: 0.35s; }
+    #contact.footer-section-active .footer-delay-7 { transition-delay: 0.45s; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .footer-reveal-item {
+        opacity: 1 !important;
+        transform: none !important;
+        filter: none !important;
+        transition: none !important;
+      }
+      .accordion-content,
+      #project-modal,
+      #project-modal-card {
+        transition: none !important;
+      }
+    }
+
+    /* ============================================================
+       BESPOKE EDITORIAL SPLIT-CURTAIN LOADER
+       ============================================================ */
+    .st-loader {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100svh;
+      background: #0E0E0D;
+      z-index: 999999;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: max(2rem, env(safe-area-inset-top)) max(1.5rem, env(safe-area-inset-right)) max(2rem, env(safe-area-inset-bottom)) max(1.5rem, env(safe-area-inset-left));
+      user-select: none;
+      transition: transform 0.7s cubic-bezier(0.77, 0, 0.175, 1), opacity 0.55s ease, visibility 0.7s;
+    }
+
+    .st-loader.loader-hidden {
+      transform: translateY(-100%);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body class="antialiased text-[#141413] bg-[#F5F2EB]">
+
+  <!-- ============================================================
+       PORTFOLIO CONFIGURATION — EDIT LINKS & IMAGES HERE
+       ============================================================ -->
+  <script>
+    // Paste your Google Drive link here
+    const RESUME_LINK = "";
+
+    // Paste your Formspree/EmailJS endpoint here
+    const FORM_ENDPOINT = "";
+
+    // Replace coverImage paths and paste project links here.
+    const PROJECTS = [
+      {
+        id: "evify",
+        title: "EVify — EV Assistant",
+        subtitle: "Smart EV Charging & Driving App",
+        coverImage: "assets/projects/evify-cover.jpg",
+        coverImageMobile: "assets/projects/evify-cover.jpg",
+        link: "",
+        alt: "EVify Smart EV Charging and Driving Assistant mobile app UI design",
+        description: "Designed a comprehensive mobile application for electric vehicle owners to find charging stations, track charging status, and optimize driving routes with a focus on accessibility and seamless UX.",
+        deliverables: ["Station Discovery Map", "Live Charging Telemetry", "Route Optimization Flow", "Accessible Mobile Design System"],
+        tools: ["Figma", "Prototyping", "User Research", "Design Systems"],
+        stats: "Focused on accessibility, intuitive route planning, and real-time charging clarity."
+      },
+      {
+        id: "aurafin",
+        title: "Aurafin Platform",
+        subtitle: "Financial Management UI/UX",
+        coverImage: "assets/projects/aurafin-cover.svg",
+        coverImageMobile: "assets/projects/aurafin-cover.svg",
+        link: "",
+        alt: "Aurafin Financial Management Platform dashboard UI design",
+        description: "Developed UI/UX design for a modern financial management platform, focusing on intuitive dashboards, clear data visualization, and smooth user flows for complex financial operations.",
+        deliverables: ["Executive Financial Dashboard", "Data Visualization System", "Simplified Transaction Flows", "Responsive Web Interface"],
+        tools: ["Figma", "Wireframing", "Interaction Design", "Design Systems"],
+        stats: "Streamlined complex financial workflows into clean, scannable visual hierarchies."
+      },
+      {
+        id: "shipfinex-dubai",
+        title: "Shipfinex Dubai",
+        subtitle: "Fintech UI/UX Internship",
+        coverImage: "assets/projects/shipfinex-dubai-cover.jpg",
+        coverImageMobile: "assets/projects/shipfinex-dubai-cover.jpg",
+        link: "",
+        alt: "Shipfinex Dubai Fintech Platform UI/UX Case Study",
+        description: "Completed a 6-month UI/UX internship at Shipfinex Dubai, a fintech company. Designed platform interfaces focusing on usability and visual consistency while collaborating with cross-functional teams.",
+        deliverables: ["Platform Interface Design", "Wireframing & Prototyping", "Iterative User Feedback Loops", "Visual Consistency Audit"],
+        tools: ["Figma", "Prototyping", "User Testing", "Design Systems"],
+        stats: "Sep 2025 – Mar 2026 • Recognized for punctuality, dedication, and inquisitive problem solving."
+      },
+      {
+        id: "personal-portfolio",
+        title: "Personal Portfolio Website",
+        subtitle: "TypeScript Portfolio Experience",
+        coverImage: "assets/projects/portfolio-cover.jpg",
+        coverImageMobile: "assets/projects/portfolio-cover.jpg",
+        link: "",
+        alt: "Personal Portfolio Website UI and TypeScript Frontend Architecture",
+        description: "A modern, responsive portfolio website showcasing design and frontend engineering work. Built with TypeScript for clean architecture, smooth animations, and optimized performance.",
+        deliverables: ["Responsive Grid Architecture", "TypeScript Interactive Components", "Smooth Motion System", "Performance Optimization"],
+        tools: ["TypeScript", "React", "HTML5 / CSS3", "Figma"],
+        stats: "Bridging design thinking with production-ready frontend development."
+      },
+      {
+        id: "design-systems-lab",
+        title: "Design Systems Lab",
+        subtitle: "Tokens, Wireframes & Interaction Design",
+        coverImage: "assets/projects/design-systems-cover.svg",
+        coverImageMobile: "assets/projects/design-systems-cover.svg",
+        link: "",
+        alt: "Design Systems Lab modular color tokens, typography, and wireframe components",
+        description: "Reusable UI component libraries, typography scales, and research-backed prototyping workflows bridging Figma design systems with React and TypeScript implementation.",
+        deliverables: ["Design Token Architecture", "Interactive Prototypes", "Usability Validation"],
+        tools: ["Figma", "Sketch", "Illustrator", "React"],
+        stats: "Figma • Sketch • Photoshop • Illustrator • TypeScript • React"
+      }
+    ];
+  </script>
+
+  <!-- Accessibility: Skip to Main Content -->
+  <a href="#home" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[1000000] focus:min-h-[44px] focus:inline-flex focus:items-center focus:px-4 focus:py-2.5 focus:rounded-full focus:bg-[#141413] focus:text-white focus:font-mono focus:text-xs focus:font-bold focus:shadow-xl">
+    SKIP TO MAIN CONTENT
+  </a>
+
+  <!-- BEGIN: Editorial Counter & Split-Curtain Loader -->
+  <div id="st-loader" class="st-loader" aria-label="Loading screen">
+    <div class="w-full max-w-md flex flex-col gap-6">
+      <div class="flex items-baseline justify-between border-b border-white/15 pb-4">
+        <div>
+          <span class="font-mono text-[10px] tracking-[0.25em] uppercase text-neutral-400 block mb-1">PORTFOLIO // <span id="loader-year">2026</span></span>
+          <div class="text-xl sm:text-3xl font-extrabold tracking-tight text-[#F5F2EB] flex items-center gap-1.5">
+            <span>SHUBHAM TIWARI</span>
+            <span class="inline-block w-2 h-2 rounded-full bg-[#E0532C]"></span>
+          </div>
+        </div>
+        <div id="st-loader-pct" class="font-mono text-3xl sm:text-4xl font-bold text-[#E0532C] tabular-nums">00%</div>
+      </div>
+      <div class="w-full h-[2px] bg-white/10 rounded-full overflow-hidden">
+        <div id="st-loader-bar" class="h-full bg-[#F5F2EB] transition-all duration-75" style="width: 0%;"></div>
+      </div>
+      <div class="flex items-center justify-between font-mono text-[10px] tracking-widest uppercase text-neutral-400">
+        <span>UI/UX DESIGNER &amp; FRONTEND DEVELOPER</span>
+        <button type="button" class="min-h-[44px] px-2 cursor-pointer hover:text-white transition" onclick="window.__dismissLoader && window.__dismissLoader()">SKIP [ESC]</button>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function() {
+      const yr = String(new Date().getFullYear());
+      const loaderYr = document.getElementById('loader-year');
+      if (loaderYr) loaderYr.textContent = yr;
+
+      const loader = document.getElementById('st-loader');
+      const pctEl = document.getElementById('st-loader-pct');
+      const barEl = document.getElementById('st-loader-bar');
+      if (!loader || !pctEl || !barEl) return;
+
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      document.body.style.overflow = 'hidden';
+      let dismissed = false;
+
+      function dismissLoader() {
+        if (dismissed) return;
+        dismissed = true;
+        loader.classList.add('loader-hidden');
+        document.body.style.overflow = '';
+        const homeSection = document.getElementById('home');
+        if (homeSection) {
+          requestAnimationFrame(() => homeSection.classList.add('hero-active'));
+        }
+        setTimeout(() => {
+          if (loader.parentNode) loader.parentNode.removeChild(loader);
+        }, reduced ? 50 : 750);
+      }
+      window.__dismissLoader = dismissLoader;
+
+      if (reduced) {
+        pctEl.textContent = '100%';
+        barEl.style.width = '100%';
+        dismissLoader();
+        return;
+      }
+
+      let progress = 0;
+      const start = performance.now();
+      const duration = 1050;
+
+      function tick(now) {
+        if (dismissed) return;
+        const t = Math.min((now - start) / duration, 1);
+        const eased = 1 - Math.pow(1 - t, 3);
+        progress = Math.round(eased * 100);
+        pctEl.textContent = String(progress).padStart(2, '0') + '%';
+        barEl.style.width = progress + '%';
+        if (t < 1) {
+          requestAnimationFrame(tick);
+        } else {
+          setTimeout(dismissLoader, 160);
+        }
+      }
+      requestAnimationFrame(tick);
+
+      loader.addEventListener('click', dismissLoader);
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') dismissLoader();
+      }, { once: true });
+    })();
+  </script>
+  <!-- END: Editorial Loader -->
+
+  <!-- Notification Toast Container -->
+  <div id="toast-container" role="status" aria-live="polite" aria-atomic="true" class="fixed right-4 sm:right-6 z-50 flex flex-col gap-2 pointer-events-none" style="bottom: max(1.5rem, env(safe-area-inset-bottom));"></div>
+
+  <!-- BEGIN: Navigation Header -->
+  <header class="relative z-40 bg-[#F5F2EB]/95 backdrop-blur-md transition-all duration-300 w-full safe-top-pad pb-4 px-5 sm:px-6 md:px-14 max-w-[1400px] mx-auto flex items-center justify-between gap-3" data-purpose="site-navigation">
+    <!-- Left Brand Name + Editorial Hairline -->
+    <div class="flex items-center gap-4 lg:gap-7 min-w-0">
+      <a class="group min-h-[44px] inline-flex items-center font-extrabold text-sm md:text-base tracking-[0.14em] uppercase text-[#141413] whitespace-nowrap" href="#home">
+        <span>SHUBHAM TIWARI</span>
+      </a>
+      <span class="hidden lg:block w-20 xl:w-28 h-[1px] bg-[#C9C3B6]" aria-hidden="true"></span>
+    </div>
+
+    <!-- Right Editorial Dot-Separated Navigation + Resume + Contact -->
+    <div class="flex items-center gap-2 sm:gap-3">
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-1 text-[11px] font-semibold tracking-[0.15em] uppercase text-[#4A4944]">
+        <a id="nav-home" class="min-h-[44px] px-2.5 inline-flex items-center rounded-lg hover:text-[#141413] transition-colors" href="#home">HOME</a>
+        <span class="text-[#9E998E]" aria-hidden="true">&bull;</span>
+        <a id="nav-about" class="min-h-[44px] px-2.5 inline-flex items-center rounded-lg hover:text-[#141413] transition-colors" href="#about">ABOUT</a>
+        <span class="text-[#9E998E]" aria-hidden="true">&bull;</span>
+        <a id="nav-experience" class="min-h-[44px] px-2.5 inline-flex items-center rounded-lg hover:text-[#141413] transition-colors" href="#experience">JOURNEY</a>
+        <span class="text-[#9E998E]" aria-hidden="true">&bull;</span>
+        <a id="nav-projects" class="min-h-[44px] px-2.5 inline-flex items-center rounded-lg hover:text-[#141413] transition-colors" href="#projects">PROJECTS</a>
+        <span class="text-[#9E998E]" aria-hidden="true">&bull;</span>
+        <a id="nav-services" class="min-h-[44px] px-2.5 inline-flex items-center rounded-lg hover:text-[#141413] transition-colors" href="#services">SKILLS</a>
+      </nav>
+
+      <!-- Navbar Resume Slot (controlled by RESUME_LINK) -->
+      <span id="nav-resume-slot" class="hidden md:inline-flex"></span>
+
+      <button type="button" onclick="openContactModal()" class="hidden md:inline-flex items-center gap-1.5 min-h-[44px] px-4 py-2 rounded-full bg-[#141413] hover:bg-[#E0532C] text-white text-[11px] font-mono font-semibold tracking-[0.14em] uppercase transition-colors shadow-sm whitespace-nowrap">
+        <span>CONTACT</span>
+        <span aria-hidden="true">↗</span>
+      </button>
+
+      <!-- Mobile Hamburger Button (44x44px tap target) -->
+      <button id="mobile-menu-btn" type="button" onclick="toggleMobileMenu()" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer" class="md:hidden w-11 h-11 rounded-full border border-[#DDD8CC] bg-white/90 flex items-center justify-center hover:border-[#141413] transition text-[#141413] shrink-0">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="4" x2="20" y1="7" y2="7"></line><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="17" y2="17"></line></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile navigation" onclick="if(event.target === this) toggleMobileMenu()" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300 flex justify-end">
+    <div id="mobile-drawer-content" class="w-full max-w-sm bg-[#F5F2EB] h-full p-6 sm:p-8 safe-drawer-pad flex flex-col justify-between transform translate-x-full transition-transform duration-300 shadow-2xl overflow-y-auto">
+      <div>
+        <div class="flex items-center justify-between pb-5 border-b border-[#DDD8CC]">
+          <span class="font-extrabold text-lg tracking-tight flex items-center gap-1.5">SHUBHAM<span class="w-2 h-2 rounded-full bg-[#E0532C] inline-block"></span></span>
+          <button id="mobile-menu-close" type="button" onclick="toggleMobileMenu()" aria-label="Close navigation menu" class="w-11 h-11 rounded-full border border-[#C9C3B6] flex items-center justify-center text-[#141413] hover:border-[#141413] bg-white">
+            ✕
+          </button>
+        </div>
+        <nav aria-label="Mobile navigation links" class="flex flex-col gap-1 mt-5 text-base font-bold tracking-wider">
+          <a onclick="toggleMobileMenu()" href="#home" class="min-h-[48px] flex items-center border-b border-[#DDD8CC] hover:text-[#E0532C]">HOME</a>
+          <a onclick="toggleMobileMenu()" href="#about" class="min-h-[48px] flex items-center border-b border-[#DDD8CC] hover:text-[#E0532C]">ABOUT ME</a>
+          <a onclick="toggleMobileMenu()" href="#experience" class="min-h-[48px] flex items-center border-b border-[#DDD8CC] hover:text-[#E0532C]">EXPERIENCE</a>
+          <a onclick="toggleMobileMenu()" href="#projects" class="min-h-[48px] flex items-center border-b border-[#DDD8CC] hover:text-[#E0532C]">FEATURED WORK</a>
+          <a onclick="toggleMobileMenu()" href="#landing-pages" class="min-h-[48px] flex items-center border-b border-[#DDD8CC] hover:text-[#E0532C]">UI ARCHIVE</a>
+          <a onclick="toggleMobileMenu()" href="#services" class="min-h-[48px] flex items-center border-b border-[#DDD8CC] hover:text-[#E0532C]">SKILLS &amp; UX PRINCIPLES</a>
+        </nav>
+
+        <!-- Reachable Resume & Contact CTAs in mobile menu -->
+        <div class="mt-6 flex flex-col gap-3">
+          <span id="mobile-resume-slot" class="w-full flex"></span>
+          <button type="button" onclick="toggleMobileMenu(); openContactModal();" class="w-full min-h-[48px] rounded-full bg-[#141413] hover:bg-[#E0532C] text-white font-mono text-xs font-bold tracking-widest uppercase transition-colors flex items-center justify-center gap-2">
+            <span>CONTACT ME</span>
+            <span aria-hidden="true">↗</span>
+          </button>
+        </div>
+      </div>
+      <div class="pt-6 mt-6 border-t border-[#DDD8CC]">
+        <p class="font-mono text-xs uppercase tracking-widest text-[#57554F] mb-1">SHUBHAM TIWARI</p>
+        <p class="text-xs font-semibold text-[#141413]">UI/UX Designer &amp; Frontend Developer</p>
+        <p class="font-mono text-[11px] text-[#57554F] mt-1">Ludhiana, Punjab, India</p>
+      </div>
+    </div>
+  </div>
+  <!-- END: Navigation -->
+
+  <!-- BEGIN: Centered Editorial Portrait Hero Section -->
+  <main class="relative max-w-[1400px] mx-auto px-5 sm:px-6 md:px-14 pt-4 sm:pt-6 md:pt-10 pb-12 md:pb-20 overflow-hidden" data-purpose="hero-section" id="home">
+    <!-- Giant Centered Two-Line Editorial Header (clamp keeps 360px overflow-free) -->
+    <div id="hero-title-parallax" class="text-center w-full mb-2 md:mb-4 relative z-0 select-none will-change-transform">
+      <h1 id="hero-title" class="hero-headline-clamp font-extrabold uppercase leading-[0.86] tracking-[-0.025em]" aria-label="Explore My Portfolio">
+        <span class="block hero-explore-shadow" data-split-line="solid">EXPLORE MY</span>
+        <span class="block" data-split-line="fade">PORTFOLIO</span>
+      </h1>
+    </div>
+
+    <!-- Center Real Monochrome Portrait & Symmetrical Flanking Columns -->
+    <div class="relative grid grid-cols-1 md:grid-cols-12 items-center gap-6 md:gap-0">
+
+      <!-- Left Column: Designer Tag, Scroll Button & Download Resume -->
+      <div class="md:col-span-3 flex flex-col items-start pl-1 md:pl-6 order-2 md:order-1 pt-2 md:pt-10">
+        <span class="hero-reveal-item text-[11px] md:text-xs font-semibold tracking-[0.14em] uppercase text-[#141413] mb-4 md:mb-5" style="--hero-delay: 360ms;">
+          UI/UX DESIGNER &amp; FRONTEND DEVELOPER
+        </span>
+        <div class="hero-reveal-item flex flex-wrap items-center gap-3" style="--hero-delay: 460ms;">
+          <a class="circle-btn w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 shrink-0" href="#about" aria-label="Scroll to About Section">
+            <svg class="w-5 h-5 text-[#141413] transform rotate-45" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+              <path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </a>
+          <span id="hero-resume-slot" class="inline-flex"></span>
+        </div>
+      </div>
+
+      <!-- Center Column: Authentic Monochrome Puffer Portrait Cutout -->
+      <div id="hero-portrait-parallax" class="md:col-span-6 flex justify-center order-1 md:order-2 relative z-10 -mt-4 sm:-mt-14 md:-mt-24 lg:-mt-28 will-change-transform">
+        <div class="hero-portrait-reveal relative w-[235px] h-[338px] sm:w-[320px] sm:h-[460px] md:w-[370px] md:h-[532px] lg:w-[410px] lg:h-[590px] flex items-end justify-center hero-portrait-mask">
+          <img
+            src="assets/shubham_portrait_cutout.png?v=2"
+            alt="Shubham Tiwari — UI/UX Designer &amp; Frontend Developer"
+            width="800"
+            height="1152"
+            fetchpriority="high"
+            decoding="async"
+            class="w-full h-full object-contain object-bottom pointer-events-none select-none"
+          />
+        </div>
+      </div>
+
+      <!-- Right Column: Pitch Quote, Hairline & Disciplines -->
+      <div class="md:col-span-3 flex flex-col items-start text-left order-3 pt-2 md:pt-10 pl-1 md:pl-8 space-y-4 md:space-y-5">
+        <p class="hero-reveal-item text-xs uppercase font-medium leading-relaxed tracking-[0.08em] text-[#141413] max-w-[260px]" style="--hero-delay: 380ms;">
+          I AM PASSIONATE ABOUT CREATING WEBSITES THAT STAND OUT FROM THE CROWD.
+        </p>
+
+        <div class="hero-line-expand w-8 h-[1px] bg-[#141413]/45" aria-hidden="true"></div>
+
+        <div class="flex flex-col space-y-0.5 text-xs font-semibold tracking-[0.16em] text-[#383733] uppercase">
+          <a href="#services" onclick="selectService(0)" class="hero-reveal-item group min-h-[44px] pr-3 hover:text-[#141413] transition-all inline-flex items-center gap-2" style="--hero-delay: 460ms;">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#E0532C] opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true"></span>
+            <span>UI/UX</span>
+            <span class="touch-always-arrow text-[#E0532C] opacity-0 group-hover:opacity-100 transition-opacity text-[11px]" aria-hidden="true">↗</span>
+          </a>
+          <a href="#services" onclick="selectService(1)" class="hero-reveal-item group min-h-[44px] pr-3 hover:text-[#141413] transition-all inline-flex items-center gap-2" style="--hero-delay: 530ms;">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#E0532C] opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true"></span>
+            <span>DESIGN SYSTEMS</span>
+            <span class="touch-always-arrow text-[#E0532C] opacity-0 group-hover:opacity-100 transition-opacity text-[11px]" aria-hidden="true">↗</span>
+          </a>
+          <a href="#services" onclick="selectService(2)" class="hero-reveal-item group min-h-[44px] pr-3 hover:text-[#E0532C] transition-all inline-flex items-center gap-2 font-extrabold text-[#141413]" style="--hero-delay: 600ms;">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#E0532C] opacity-0 group-hover:opacity-100 transition-opacity" aria-hidden="true"></span>
+            <span>FRONTEND DEV</span>
+            <span class="touch-always-arrow text-[#E0532C] opacity-0 group-hover:opacity-100 transition-opacity text-[11px]" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </main>
+  <!-- END: Hero Section -->
+
+  <script>
+    (function initHeroExtras() {
+      const heroSection = document.getElementById('home');
+      const heroTitle = document.getElementById('hero-title');
+      if (!heroSection || !heroTitle) return;
+
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const canHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+      let charIndex = 0;
+      const lines = heroTitle.querySelectorAll('[data-split-line]');
+      lines.forEach((line) => {
+        const mode = line.getAttribute('data-split-line');
+        const rawText = line.textContent;
+        line.textContent = '';
+
+        for (const ch of rawText) {
+          if (ch === ' ') {
+            const space = document.createElement('span');
+            space.innerHTML = '&nbsp;';
+            space.className = 'inline-block w-[0.22em]';
+            line.appendChild(space);
+            continue;
+          }
+
+          const mask = document.createElement('span');
+          mask.className = 'hero-char-mask';
+
+          const span = document.createElement('span');
+          span.textContent = ch;
+          span.className = mode === 'fade' ? 'hero-char hero-fade-title' : 'hero-char text-[#141413]';
+          span.style.setProperty('--char-delay', `${120 + charIndex * 26}ms`);
+
+          mask.appendChild(span);
+          line.appendChild(mask);
+          charIndex++;
+        }
+      });
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          const loader = document.getElementById('st-loader');
+          if (loader && !loader.classList.contains('loader-hidden')) return;
+          if (entry.isIntersecting) {
+            heroSection.classList.add('hero-active');
+          } else if (!prefersReduced) {
+            heroSection.classList.remove('hero-active');
+          }
+        });
+      }, { threshold: 0.12 });
+      observer.observe(heroSection);
+
+      const titleLayer = document.getElementById('hero-title-parallax');
+      const portraitLayer = document.getElementById('hero-portrait-parallax');
+
+      if (!prefersReduced && canHover && titleLayer && portraitLayer) {
+        let targetMouseX = 0, targetMouseY = 0;
+        let currentMouseX = 0, currentMouseY = 0;
+        let rafId = null;
+
+        function updateParallax() {
+          currentMouseX += (targetMouseX - currentMouseX) * 0.08;
+          currentMouseY += (targetMouseY - currentMouseY) * 0.08;
+
+          const scrollRatio = Math.min(Math.max(window.scrollY / (window.innerHeight || 800), 0), 1);
+          const titleScrollY = scrollRatio * 36;
+          const portraitScrollY = scrollRatio * -16;
+
+          titleLayer.style.transform = `translate3d(${(-currentMouseX * 8).toFixed(2)}px, ${(titleScrollY - currentMouseY * 5).toFixed(2)}px, 0)`;
+          portraitLayer.style.transform = `translate3d(${(currentMouseX * 11).toFixed(2)}px, ${(portraitScrollY + currentMouseY * 7).toFixed(2)}px, 0)`;
+
+          if (Math.abs(targetMouseX - currentMouseX) > 0.002 || Math.abs(targetMouseY - currentMouseY) > 0.002) {
+            rafId = requestAnimationFrame(updateParallax);
+          } else {
+            rafId = null;
+          }
+        }
+
+        function scheduleParallax() {
+          if (!rafId) rafId = requestAnimationFrame(updateParallax);
+        }
+
+        heroSection.addEventListener('pointermove', (e) => {
+          if (e.pointerType !== 'mouse') return;
+          const rect = heroSection.getBoundingClientRect();
+          targetMouseX = ((e.clientX - rect.left) / rect.width - 0.5) * 2;
+          targetMouseY = ((e.clientY - rect.top) / rect.height - 0.5) * 2;
+          scheduleParallax();
+        }, { passive: true });
+
+        heroSection.addEventListener('pointerleave', () => {
+          targetMouseX = 0;
+          targetMouseY = 0;
+          scheduleParallax();
+        }, { passive: true });
+
+        window.addEventListener('scroll', scheduleParallax, { passive: true });
+      }
+    })();
+  </script>
+
+  <!-- BEGIN: Editorial Profile & Mobile-First Craft Statement -->
+  <section class="max-w-[1400px] mx-auto px-5 sm:px-6 md:px-14 pb-16 md:pb-20 pt-4 border-t border-[#DDD8CC]" data-purpose="profile-statement" id="profile-statement">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 pt-10 md:pt-14 items-start">
+      <div class="lg:col-span-4 space-y-4">
+        <span class="font-mono text-xs font-semibold tracking-[0.2em] uppercase text-[#E0532C] block">
+          UI/UX DESIGNER &amp; FRONTEND DEVELOPER
+        </span>
+        <h2 class="text-2xl sm:text-3xl font-black uppercase tracking-tight text-[#141413] leading-tight">
+          DESIGNING FOR CLARITY ON <span class="font-serif italic font-normal lowercase text-[#E0532C]">every</span> DEVICE
+        </h2>
+        <div class="flex flex-wrap gap-2 pt-2">
+          <span class="px-3 py-1.5 rounded-full bg-white border border-[#DDD8CC] font-mono text-[11px] font-semibold text-[#141413]">Mobile-First</span>
+          <span class="px-3 py-1.5 rounded-full bg-white border border-[#DDD8CC] font-mono text-[11px] font-semibold text-[#141413]">Multi-Screen UX</span>
+          <span class="px-3 py-1.5 rounded-full bg-white border border-[#DDD8CC] font-mono text-[11px] font-semibold text-[#141413]">Reusable Components</span>
+        </div>
+      </div>
+
+      <div class="lg:col-span-8 space-y-6">
+        <p class="text-base sm:text-lg md:text-xl font-medium leading-relaxed text-[#141413]">
+          As a UI/UX Designer with frontend development knowledge, I focus on creating clean, modern, user-friendly and responsive designs. I follow a mobile-first approach, maintain visual consistency, use proper spacing, typography, colors and visual hierarchy, and ensure accessibility across different screen sizes.
+        </p>
+        <p class="text-sm sm:text-base leading-relaxed text-[#57554F]">
+          While designing multi-screen experiences, I focus on smooth navigation, clear user flows, reusable components, interactive states and intuitive interactions. My goal is not just to make interfaces visually appealing but to solve real user problems and create meaningful digital experiences that are easy to use on every device.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-4 border-t border-[#DDD8CC]">
+          <div class="p-4 rounded-2xl bg-white border border-[#DDD8CC]">
+            <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-[#E0532C] block mb-1">01 / FLOW</span>
+            <span class="text-xs font-bold text-[#141413]">Smooth Navigation &amp; User Flows</span>
+          </div>
+          <div class="p-4 rounded-2xl bg-white border border-[#DDD8CC]">
+            <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-[#E0532C] block mb-1">02 / SYSTEM</span>
+            <span class="text-xs font-bold text-[#141413]">Reusable UI Components</span>
+          </div>
+          <div class="p-4 rounded-2xl bg-white border border-[#DDD8CC]">
+            <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-[#E0532C] block mb-1">03 / STATES</span>
+            <span class="text-xs font-bold text-[#141413]">Intuitive Interactive States</span>
+          </div>
+          <div class="p-4 rounded-2xl bg-white border border-[#DDD8CC]">
+            <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-[#E0532C] block mb-1">04 / SCALE</span>
+            <span class="text-xs font-bold text-[#141413]">Accessible Across Devices</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- END: Editorial Profile & Mobile-First Craft Statement -->
+
+  <!-- BEGIN: About Section (ScrollExpandMedia Component) -->
+  <section class="relative w-full bg-[#0E0E0D] text-[#F5F2EB]" id="about" style="min-height: 175svh;">
+    <div class="sticky top-0 w-full h-[100dvh] overflow-hidden flex flex-col items-center justify-start z-10">
+      <!-- Background Ambient -->
+      <div id="sem-bg-img" class="absolute inset-0 z-0 h-full w-full pointer-events-none transition-opacity duration-150 ease-out" style="will-change: opacity; transform: translateZ(0);">
+        <img
+          src="assets/shubham_about_bg.jpg"
+          alt="Minimalist Brutalist Architectural Horizon"
+          width="1344"
+          height="756"
+          loading="lazy"
+          decoding="async"
+          class="w-full h-full object-cover object-center"
+        />
+        <div class="absolute inset-0 bg-black/30"></div>
+      </div>
+
+      <!-- Centered Interactive Stage Container -->
+      <div class="container mx-auto flex flex-col items-center justify-start relative z-10 w-full h-full">
+        <div class="flex flex-col items-center justify-center w-full h-[100dvh] relative">
+          
+          <!-- Expanding Media Card -->
+          <div
+            id="sem-media-container"
+            class="absolute z-0 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 rounded-2xl overflow-hidden shadow-2xl transition-none bg-[#0B0B0C]"
+            style="width: 300px; height: 400px; max-width: 94vw; max-height: 84dvh; box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.9); border: 1px solid rgba(255,255,255,0.35); will-change: width, height; backface-visibility: hidden;"
+          >
+            <div class="relative w-full h-full overflow-hidden rounded-xl flex items-center justify-center bg-[#0B0B0C]">
+              <img
+                id="sem-media-img"
+                src="assets/shubham_about_focus.jpg"
+                alt="Shubham Tiwari — UI/UX Designer &amp; Frontend Developer"
+                width="1024"
+                height="1024"
+                loading="lazy"
+                decoding="async"
+                class="w-full h-full object-cover rounded-xl transition-none"
+                style="transform: scale(1.02) translateZ(0); transform-origin: center; backface-visibility: hidden;"
+              />
+              <img
+                id="sem-media-blur"
+                src="assets/shubham_about_focus.jpg"
+                alt=""
+                aria-hidden="true"
+                width="1024"
+                height="1024"
+                loading="lazy"
+                decoding="async"
+                class="absolute inset-0 w-full h-full object-cover rounded-xl transition-none pointer-events-none"
+                style="filter: blur(18px); transform: scale(1.08) translateZ(0); transform-origin: center; opacity: 1; will-change: opacity; backface-visibility: hidden;"
+              />
+              <div id="sem-media-overlay" class="absolute inset-0 bg-gradient-to-b from-black/80 via-black/25 to-black/85 rounded-xl transition-opacity duration-150 pointer-events-none"></div>
+
+              <!-- Perimeter About Layout -->
+              <div
+                id="sem-media-content"
+                class="absolute inset-0 z-20 flex flex-col justify-between p-4 sm:p-7 md:p-9 overflow-y-auto no-scrollbar pointer-events-none opacity-0 transition-all duration-300 select-none"
+              >
+                <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 border-b border-white/10 pb-3">
+                  <h3 class="text-xs sm:text-sm md:text-base font-extrabold uppercase tracking-tight text-[#F5F2EB] max-w-xl">
+                    SOLVING REAL USER PROBLEMS WITH CLEAN, RESPONSIVE EXPERIENCES
+                  </h3>
+                  <span class="text-[10px] font-mono tracking-wider uppercase text-[#E0532C] shrink-0">
+                    MOBILE-FIRST &bull; ACCESSIBLE ON EVERY DEVICE
+                  </span>
+                </div>
+
+                <div class="flex-1 pointer-events-none min-h-[28px] sm:min-h-[110px] md:min-h-[170px]"></div>
+
+                <div class="pt-3 border-t border-white/10 flex flex-col md:flex-row md:items-end justify-between gap-4">
+                  <div class="max-w-xl space-y-2">
+                    <div class="flex items-center gap-2.5 flex-wrap">
+                      <span class="text-[10px] font-bold tracking-widest uppercase text-[#E0532C]">MULTI-SCREEN CRAFT</span>
+                      <div class="h-px bg-white/15 w-6" aria-hidden="true"></div>
+                      <span class="text-[10px] font-mono tracking-widest uppercase text-neutral-300">BCA, SPECIALIZATION IN UI/UX DESIGN</span>
+                    </div>
+                    <p class="text-xs sm:text-sm font-normal leading-relaxed text-neutral-200">
+                      Combining UI/UX design thinking with frontend engineering—maintaining visual consistency, typography, spacing, and smooth navigation across every screen size.
+                    </p>
+                  </div>
+
+                  <div class="flex flex-wrap items-center gap-3 shrink-0 pt-1 md:pt-0">
+                    <button type="button" onclick="openContactModal()" class="pointer-events-auto min-h-[44px] px-5 py-2.5 rounded-full bg-[#E0532C] text-white hover:bg-[#c84623] text-xs font-bold tracking-wider uppercase transition-all duration-200 inline-flex items-center gap-2">
+                      <span>HIRE / COLLABORATE</span>
+                      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path d="M14 5l7 7m0 0l-7 7m7-7H3" stroke-linecap="round" stroke-linejoin="round"></path>
+                      </svg>
+                    </button>
+                    <a href="#services" class="pointer-events-auto min-h-[44px] inline-flex items-center px-5 py-2.5 rounded-full border border-neutral-500 hover:border-white text-white text-xs font-bold tracking-wider uppercase transition-all duration-200">
+                      SKILLS MATRIX
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card Subtitles -->
+            <div class="flex flex-col items-center text-center relative z-10 mt-4 pointer-events-none">
+              <p id="sem-date" class="text-lg sm:text-xl md:text-2xl text-neutral-300 font-semibold tracking-wider uppercase transition-none drop-shadow">
+                SUMMARY &amp; APPROACH
+              </p>
+              <p id="sem-scroll-prompt" class="text-[#E0532C] font-mono font-medium text-xs tracking-widest uppercase transition-none mt-1 drop-shadow">
+                SCROLL TO EXPAND
+              </p>
+            </div>
+          </div>
+
+          <!-- Splitting Title Header -->
+          <div class="flex items-center justify-center text-center gap-2 sm:gap-4 w-full relative z-10 pointer-events-none flex-col" style="will-change: transform; backface-visibility: hidden;">
+            <h2 id="sem-title-first" class="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black text-[#F5F2EB] uppercase tracking-tight transition-none drop-shadow-2xl" style="will-change: transform, opacity;">
+              ABOUT
+            </h2>
+            <h2 id="sem-title-rest" class="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-serif italic font-normal text-[#E0532C] tracking-normal transition-none drop-shadow-2xl" style="will-change: transform, opacity;">
+              Shubham
+            </h2>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- END: About Section (ScrollExpandMedia Component) -->
+
+  <!-- BEGIN: Experience & Education Section ("Where I've Been") -->
+  <section
+    class="relative w-full bg-[#09090A] text-[#F5F2EB] overflow-hidden md:overflow-visible"
+    data-purpose="experience-section"
+    id="experience"
+    string="progress"
+    string-id="experience-journey"
+  >
+    <div
+      id="exp-sticky-viewport"
+      class="w-full overflow-hidden bg-[#09090A] flex flex-col justify-between select-none"
+    >
+      <!-- Atmospheric Dot Grid -->
+      <div class="absolute inset-0 pointer-events-none opacity-20">
+        <div class="absolute inset-0" style="background-image: radial-gradient(rgba(245, 242, 235, 0.08) 1px, transparent 1px); background-size: 40px 40px;"></div>
+      </div>
+
+      <!-- Ambient Horizontal Running Tickers -->
+      <div class="hidden md:flex absolute inset-0 flex-col justify-around pointer-events-none overflow-hidden opacity-[0.035]">
+        <div id="exp-ticker-top" class="whitespace-nowrap font-black uppercase text-[14vw] tracking-tighter will-change-transform leading-none">
+          UI/UX DESIGNER &amp; FRONTEND DEVELOPER &nbsp;&nbsp; DESIGN SYSTEMS &nbsp;&nbsp; UI/UX DESIGNER &amp; FRONTEND DEVELOPER &nbsp;&nbsp;
+        </div>
+        <div id="exp-ticker-bottom" class="whitespace-nowrap font-black uppercase text-[14vw] tracking-tighter will-change-transform leading-none">
+          CHANDIGARH UNIVERSITY &nbsp;&nbsp; SHIPFINEX DUBAI &nbsp;&nbsp; FIGMA &amp; REACT &nbsp;&nbsp; CHANDIGARH UNIVERSITY &nbsp;&nbsp;
+        </div>
+      </div>
+
+      <!-- Top Editorial HUD Bar -->
+      <header class="relative z-30 w-full px-5 sm:px-6 md:px-14 pt-6 pb-4 flex items-center justify-between border-b border-white/[0.08] backdrop-blur-md bg-[#09090A]/80">
+        <div class="flex items-center gap-3">
+          <span class="w-2 h-2 rounded-full bg-[#E0532C] shrink-0" aria-hidden="true"></span>
+          <span id="exp-hud-phase" class="font-mono text-[10px] sm:text-[11px] font-semibold tracking-widest uppercase text-neutral-300 truncate">
+            01 / UI/UX DESIGNER &amp; FRONTEND DEVELOPER
+          </span>
+        </div>
+
+        <div class="flex items-center gap-3 shrink-0">
+          <div class="w-20 sm:w-36 h-[2px] bg-white/10 rounded-full overflow-hidden">
+            <div id="exp-hud-progress" class="h-full bg-[#E0532C] transition-all duration-150 w-0"></div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Center Spatial / Swipeable Canvas -->
+      <div class="relative z-20 flex-1 w-full overflow-hidden flex items-center py-10 md:py-0">
+        <div
+          id="exp-horizontal-stage"
+          class="flex items-stretch md:items-center h-full will-change-transform transition-none"
+        >
+          <!-- ================= INTRO PANEL ================= -->
+          <div class="exp-panel flex-shrink-0 w-full md:w-[85vw] px-6 sm:px-10 md:px-16 lg:px-24 flex flex-col justify-center">
+            <div class="max-w-3xl">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[#E0532C]/40 bg-[#E0532C]/10 font-mono text-[10px] font-semibold tracking-widest uppercase text-[#E0532C] mb-6">
+                <span>EDUCATION &amp; EXPERIENCE</span>
+              </div>
+              <h2 class="text-4xl sm:text-7xl md:text-8xl lg:text-9xl font-black uppercase tracking-tight text-[#F5F2EB] leading-[0.88] mb-6 md:mb-8">
+                WHERE<br><span class="font-serif italic font-normal text-[#E0532C] lowercase">i've</span> BEEN
+              </h2>
+              <p class="text-sm sm:text-lg md:text-xl text-neutral-300 leading-relaxed max-w-xl font-normal">
+                From completing my BCA, specialization in UI/UX Design at Chandigarh University to designing fintech products at Shipfinex Dubai.
+              </p>
+            </div>
+          </div>
+
+          <!-- ================= CHAPTER 01: EDUCATION ================= -->
+          <div class="exp-panel relative flex-shrink-0 w-full md:w-[100vw] px-6 sm:px-10 md:px-16 lg:px-24 flex flex-col justify-center">
+            <div
+              class="hidden md:block exp-date-bg absolute -top-8 right-12 md:right-28 text-[12vw] md:text-[14vw] font-black uppercase text-white/[0.04] tracking-tighter select-none pointer-events-none will-change-transform"
+              data-parallax-factor="0.15"
+            >
+              2023 — 2026
+            </div>
+
+            <div class="relative z-10 max-w-4xl">
+              <div class="flex flex-wrap items-center gap-3 sm:gap-4 mb-4">
+                <span class="font-mono text-xs font-semibold tracking-widest uppercase text-[#E0532C]">
+                  2023 — 2026
+                </span>
+                <span class="hidden sm:inline-block h-[1px] w-10 bg-white/20" aria-hidden="true"></span>
+                <span class="font-mono text-xs font-bold tracking-widest uppercase text-white">
+                  CHANDIGARH UNIVERSITY &bull; MOHALI, PUNJAB
+                </span>
+              </div>
+
+              <h3 class="text-3xl sm:text-6xl md:text-7xl lg:text-8xl font-black uppercase tracking-tight text-[#F5F2EB] leading-[0.94] mb-5 md:mb-6">
+                BCA, SPECIALIZATION IN UI/UX DESIGN
+              </h3>
+
+              <p class="text-sm sm:text-base md:text-lg text-neutral-300 leading-relaxed max-w-2xl mb-6 md:mb-8">
+                Earned a BCA, specialization in UI/UX Design at Chandigarh University, Gharuan — uniting human-centered design principles with responsive frontend engineering.
+              </p>
+
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 pt-5 border-t border-white/10 max-w-3xl">
+                <div>
+                  <div class="font-mono text-[10px] font-bold text-[#E0532C] uppercase tracking-widest mb-1.5">DESIGN THINKING</div>
+                  <div class="text-xs sm:text-sm text-neutral-200 font-medium leading-snug">User research, wireframing, prototyping &amp; usability testing</div>
+                </div>
+                <div>
+                  <div class="font-mono text-[10px] font-bold text-[#E0532C] uppercase tracking-widest mb-1.5">TOOLING MASTERY</div>
+                  <div class="text-xs sm:text-sm text-neutral-200 font-medium leading-snug">Figma, Photoshop, Illustrator &amp; Sketch</div>
+                </div>
+                <div>
+                  <div class="font-mono text-[10px] font-bold text-[#E0532C] uppercase tracking-widest mb-1.5">FRONTEND STACK</div>
+                  <div class="text-xs sm:text-sm text-neutral-200 font-medium leading-snug">HTML5, CSS3, JavaScript, TypeScript, React &amp; Git/GitHub</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ================= CHAPTER 02: SHIPFINEX DUBAI ================= -->
+          <div class="exp-panel relative flex-shrink-0 w-full md:w-[100vw] px-6 sm:px-10 md:px-16 lg:px-24 flex flex-col justify-center">
+            <div
+              class="hidden md:block exp-date-bg absolute -top-8 right-12 md:right-28 text-[11vw] md:text-[13vw] font-black uppercase text-white/[0.04] tracking-tighter select-none pointer-events-none will-change-transform"
+              data-parallax-factor="0.15"
+            >
+              SEP 25 — MAR 26
+            </div>
+
+            <div class="relative z-10 max-w-4xl">
+              <div class="flex flex-wrap items-center gap-3 sm:gap-4 mb-4">
+                <span class="font-mono text-xs font-semibold tracking-widest uppercase text-[#E0532C]">
+                  SEP 2025 — MAR 2026
+                </span>
+                <span class="hidden sm:inline-block h-[1px] w-10 bg-white/20" aria-hidden="true"></span>
+                <span class="font-mono text-xs font-bold tracking-widest uppercase text-white">
+                  SHIPFINEX DUBAI
+                </span>
+                <span class="inline-flex items-center px-2.5 py-0.5 rounded-full border border-[#E0532C]/40 bg-[#E0532C]/10 font-mono text-[10px] font-semibold uppercase text-[#E0532C]">
+                  FINTECH INTERNSHIP
+                </span>
+              </div>
+
+              <h3 class="text-3xl sm:text-6xl md:text-7xl lg:text-8xl font-black uppercase tracking-tight text-[#F5F2EB] leading-[0.92] mb-5 md:mb-6">
+                UI/UX DESIGNER &amp;<br>FRONTEND DEVELOPER
+              </h3>
+
+              <p class="text-sm sm:text-base md:text-lg text-neutral-300 leading-relaxed max-w-2xl mb-6 md:mb-8">
+                Completed a 6-month UI/UX design internship at Shipfinex Dubai, a fintech company — translating complex business requirements into intuitive, visually consistent platform experiences.
+              </p>
+
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 pt-5 border-t border-white/10 max-w-3xl">
+                <div>
+                  <div class="font-mono text-[10px] font-bold text-[#E0532C] uppercase tracking-widest mb-1.5">PLATFORM UI/UX</div>
+                  <div class="text-xs sm:text-sm text-neutral-200 font-medium leading-snug">Designed interfaces prioritizing usability and visual consistency</div>
+                </div>
+                <div>
+                  <div class="font-mono text-[10px] font-bold text-[#E0532C] uppercase tracking-widest mb-1.5">ITERATIVE DESIGN</div>
+                  <div class="text-xs sm:text-sm text-neutral-200 font-medium leading-snug">Wireframing, prototyping &amp; improvements from user feedback</div>
+                </div>
+                <div>
+                  <div class="font-mono text-[10px] font-bold text-[#E0532C] uppercase tracking-widest mb-1.5">COLLABORATION</div>
+                  <div class="text-xs sm:text-sm text-neutral-200 font-medium leading-snug">Recognized for punctuality, hard work &amp; inquisitive mindset</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Bottom Navigation Bar (Swipe Dots & Prev/Next on Mobile + Chapter Jumps) -->
+      <footer class="relative z-30 w-full px-5 sm:px-6 md:px-14 py-4 flex flex-wrap items-center justify-between gap-3 border-t border-white/[0.08] backdrop-blur-md bg-[#09090A]/80">
+        <!-- Mobile Swipe Controls -->
+        <div class="flex md:hidden items-center justify-between w-full gap-2">
+          <div class="flex items-center gap-2">
+            <button id="exp-mobile-prev" type="button" aria-label="Previous journey card" class="w-11 h-11 rounded-full border border-white/25 text-white flex items-center justify-center hover:border-[#E0532C] transition-colors">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button id="exp-mobile-next" type="button" aria-label="Next journey card" class="w-11 h-11 rounded-full border border-white/25 text-white flex items-center justify-center hover:border-[#E0532C] transition-colors">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+          <div class="flex items-center" role="tablist" aria-label="Journey timeline slides">
+            <button type="button" role="tab" aria-selected="true" aria-label="Journey Overview" class="exp-mobile-dot w-11 h-11 flex items-center justify-center">
+              <span class="block h-2 w-6 rounded-full bg-[#E0532C] transition-all"></span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" aria-label="Education Chandigarh University" class="exp-mobile-dot w-11 h-11 flex items-center justify-center">
+              <span class="block h-2 w-2 rounded-full bg-white/30 transition-all"></span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" aria-label="Shipfinex Dubai Internship" class="exp-mobile-dot w-11 h-11 flex items-center justify-center">
+              <span class="block h-2 w-2 rounded-full bg-white/30 transition-all"></span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Chapter Jump Pills -->
+        <div class="flex flex-wrap items-center gap-2 sm:gap-3">
+          <button
+            type="button"
+            class="exp-jump-btn min-h-[44px] font-mono text-[11px] font-bold tracking-widest uppercase px-3.5 py-2 rounded-md border border-white/20 text-white bg-white/10 transition-all hover:bg-white/20"
+            data-target-progress="0.34"
+            data-slide-index="1"
+          >
+            EDUCATION ('23–'26)
+          </button>
+          <button
+            type="button"
+            class="exp-jump-btn min-h-[44px] font-mono text-[11px] font-bold tracking-widest uppercase px-3.5 py-2 rounded-md border border-white/10 text-neutral-400 hover:text-white transition-all hover:border-white/25"
+            data-target-progress="0.78"
+            data-slide-index="2"
+          >
+            SHIPFINEX DUBAI ('25–'26)
+          </button>
+        </div>
+        <span class="hidden md:inline font-mono text-[10px] uppercase tracking-widest text-neutral-400">SCROLL TO NAVIGATE TIMELINE</span>
+      </footer>
+    </div>
+  </section>
+  <!-- END: Experience Section -->
+
+  <!-- BEGIN: Featured Work Section (FlexCarousel) -->
+  <section class="max-w-[1400px] mx-auto px-5 sm:px-6 md:px-14 py-16 md:py-20" data-purpose="featured-projects" id="projects">
+    <div class="mb-8 flex flex-col md:flex-row md:items-end justify-between gap-4">
+      <div>
+        <span class="font-mono text-xs font-semibold tracking-[0.2em] uppercase text-[#E0532C] block mb-2">SELECTED CASE STUDIES</span>
+        <h2 class="text-3xl md:text-5xl font-black uppercase tracking-tight text-[#141413]">
+          FEATURED WORK
+        </h2>
+      </div>
+      <p class="font-mono text-xs text-[#57554F] uppercase tracking-wider">
+        SWIPE, DRAG OR USE ARROWS TO EXPLORE
+      </p>
+    </div>
+
+    <div id="projects-content" class="w-full">
+      <div id="flex-carousel-container" class="rounded-3xl border border-[#DDD8CC] bg-[#EAE5D9] overflow-hidden shadow-inner h-[360px] sm:h-[480px] md:h-[560px] relative w-full">
+        <!-- FlexCarousel mounts here -->
+      </div>
+
+      <!-- Accessible Fitts's Law Control Bar, Dots & Link Slot -->
+      <div class="mt-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 px-1">
+        <div class="flex flex-wrap items-center gap-2.5">
+          <button id="flex-prev-btn" type="button" aria-label="Previous featured project" class="w-11 h-11 rounded-full border border-[#C9C3B6] bg-white hover:border-[#141413] hover:bg-[#141413] hover:text-white flex items-center justify-center transition-colors text-[#141413] shrink-0">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button id="flex-next-btn" type="button" aria-label="Next featured project" class="w-11 h-11 rounded-full border border-[#C9C3B6] bg-white hover:border-[#141413] hover:bg-[#141413] hover:text-white flex items-center justify-center transition-colors text-[#141413] shrink-0">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <span id="flex-counter" class="ml-1 font-mono text-xs font-semibold text-[#57554F] tabular-nums">01 / 05</span>
+          <span class="text-[#C9C3B6]" aria-hidden="true">&bull;</span>
+          <span id="flex-active-title" class="text-xs sm:text-sm font-bold text-[#141413] tracking-wide truncate max-w-[180px] sm:max-w-xs">EVify — EV Assistant</span>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between sm:justify-end gap-3">
+          <!-- Dot Indicators -->
+          <div id="flex-dots" class="flex items-center" role="tablist" aria-label="Featured project slides"></div>
+
+          <!-- Inspect Case Study Action (reads PROJECTS[active].link) -->
+          <span id="flex-inspect-slot" class="inline-flex"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- END: Featured Work Section -->
+
+  <!-- BEGIN: UI & Design Archive (WorksWheel / Mobile Swipe Row) Section -->
+  <section class="max-w-[1400px] mx-auto px-5 sm:px-6 md:px-14 py-16" data-purpose="landing-pages-featured-projects" id="landing-pages">
+    <div class="mb-6 md:mb-8 flex flex-col md:flex-row md:items-end justify-between gap-4">
+      <div>
+        <span class="font-mono text-xs font-semibold tracking-[0.2em] uppercase text-[#E0532C] block mb-2">INTERACTIVE PROJECT INDEX</span>
+        <h2 class="text-3xl md:text-5xl font-black uppercase tracking-tight text-[#141413]">
+          DESIGN &amp; UI ARCHIVE
+        </h2>
+      </div>
+      <p class="font-mono text-xs text-[#57554F] uppercase tracking-wider">
+        DESKTOP 3D DRUM &bull; MOBILE SWIPE CARDS
+      </p>
+    </div>
+
+    <!-- WorksWheel Container (3D Drum on Desktop >= 768px, Swipe Row on Mobile < 768px) -->
+    <div class="w-full relative overflow-hidden md:h-[600px]">
+      <div id="works-wheel-container" class="w-full h-full relative">
+        <!-- WorksWheel mounts here -->
+      </div>
+    </div>
+
+    <!-- Accessible Controls Bar & Link Slot -->
+    <div class="mt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 px-1">
+      <div class="flex items-center gap-2.5">
+        <button id="works-wheel-prev-btn" type="button" aria-label="Previous archive project" class="w-11 h-11 rounded-full border border-[#C9C3B6] bg-white hover:border-[#141413] hover:bg-[#141413] hover:text-white flex items-center justify-center transition-colors text-[#141413] shrink-0">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button id="works-wheel-next-btn" type="button" aria-label="Next archive project" class="w-11 h-11 rounded-full border border-[#C9C3B6] bg-white hover:border-[#141413] hover:bg-[#141413] hover:text-white flex items-center justify-center transition-colors text-[#141413] shrink-0">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <span id="works-wheel-counter" class="ml-1 font-mono text-xs font-semibold text-[#57554F] tabular-nums">01 / 05</span>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between sm:justify-end gap-3">
+        <!-- Archive Dot Indicators -->
+        <div id="works-wheel-dots" class="flex items-center" role="tablist" aria-label="Archive project slides"></div>
+
+        <!-- Open Selected Project Action (reads PROJECTS[active].link) -->
+        <span id="works-wheel-inspect-slot" class="inline-flex"></span>
+      </div>
+    </div>
+  </section>
+  <!-- END: Design & UI Archive Section -->
+
+  <!-- BEGIN: Technical Skills Bento, 20 UI/UX Principles & Capabilities Section -->
+  <section class="max-w-[1400px] mx-auto px-5 sm:px-6 md:px-14 py-20" data-purpose="services-section" id="services">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <span class="font-mono text-xs font-semibold tracking-[0.2em] uppercase text-[#E0532C] block mb-3">TOOLKIT &amp; UX PRINCIPLES</span>
+      <h2 class="text-3xl md:text-5xl font-black uppercase tracking-tight text-[#141413] mb-4">
+        SKILLS &amp; CAPABILITIES
+      </h2>
+      <p class="text-sm sm:text-base font-normal leading-relaxed text-[#57554F]">
+        Bridging human-centered UI/UX research with responsive TypeScript &amp; React engineering.
+      </p>
+    </div>
+
+    <!-- Bento Technical Stack Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
+      <!-- Card 1: Design Tools -->
+      <div class="p-6 rounded-3xl bg-white border border-[#DDD8CC] hover:border-[#141413] transition-colors">
+        <div class="flex items-center justify-between mb-4">
+          <span class="font-mono text-[11px] font-bold tracking-widest uppercase text-[#E0532C]">01 // DESIGN</span>
+          <span class="w-2 h-2 rounded-full bg-[#141413]" aria-hidden="true"></span>
+        </div>
+        <h3 class="text-base font-extrabold uppercase tracking-tight text-[#141413] mb-3">Design Tools</h3>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">Figma</span>
+          <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">Photoshop</span>
+          <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">Illustrator</span>
+          <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">Sketch</span>
+        </div>
+      </div>
+
+      <!-- Card 2: Frontend Development -->
+      <div class="p-6 rounded-3xl bg-white border border-[#DDD8CC] hover:border-[#141413] transition-colors">
+        <div class="flex items-center justify-between mb-4">
+          <span class="font-mono text-[11px] font-bold tracking-widest uppercase text-[#E0532C]">02 // CODE</span>
+          <span class="w-2 h-2 rounded-full bg-[#141413]" aria-hidden="true"></span>
+        </div>
+        <h3 class="text-base font-extrabold uppercase tracking-tight text-[#141413] mb-3">Frontend Dev</h3>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">HTML5</span>
+          <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">CSS3</span>
+          <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">JavaScript</span>
+          <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">TypeScript</span>
+          <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">React</span>
+          <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">Responsive UI</span>
+        </div>
+      </div>
+
+      <!-- Card 3: UI/UX Skills -->
+      <div class="p-6 rounded-3xl bg-white border border-[#DDD8CC] hover:border-[#141413] transition-colors">
+        <div class="flex items-center justify-between mb-4">
+          <span class="font-mono text-[11px] font-bold tracking-widest uppercase text-[#E0532C]">03 // UX CRAFT</span>
+          <span class="w-2 h-2 rounded-full bg-[#141413]" aria-hidden="true"></span>
+        </div>
+        <h3 class="text-base font-extrabold uppercase tracking-tight text-[#141413] mb-3">UI/UX Skills</h3>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">User Research</span>
+          <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">Wireframing</span>
+          <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">Prototyping</span>
+          <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">User Testing</span>
+          <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">Design Systems</span>
+          <span class="px-2.5 py-1 rounded-full bg-[#F5F2EB] border border-[#DDD8CC] font-mono text-xs text-[#141413]">Interaction Design</span>
+        </div>
+      </div>
+
+      <!-- Card 4: Version Control & Soft Skills -->
+      <div class="p-6 rounded-3xl bg-[#141413] text-[#F5F2EB] border border-[#141413]">
+        <div class="flex items-center justify-between mb-4">
+          <span class="font-mono text-[11px] font-bold tracking-widest uppercase text-[#E0532C]">04 // WORKFLOW</span>
+          <span class="w-2 h-2 rounded-full bg-[#E0532C]" aria-hidden="true"></span>
+        </div>
+        <h3 class="text-base font-extrabold uppercase tracking-tight text-white mb-3">Delivery &amp; Collaboration</h3>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="px-2.5 py-1 rounded-full bg-white/10 font-mono text-xs text-white">Git &amp; GitHub</span>
+          <span class="px-2.5 py-1 rounded-full bg-white/10 font-mono text-xs text-white">Problem Solving</span>
+          <span class="px-2.5 py-1 rounded-full bg-white/10 font-mono text-xs text-white">Creative Thinking</span>
+          <span class="px-2.5 py-1 rounded-full bg-white/10 font-mono text-xs text-white">Project Management</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Interactive 20 UI/UX Principles Showcase -->
+    <div class="rounded-3xl bg-white border border-[#DDD8CC] p-5 sm:p-8 md:p-10 mb-12">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-6 border-b border-[#DDD8CC]">
+        <div>
+          <span class="font-mono text-[11px] font-bold tracking-[0.2em] uppercase text-[#E0532C] block mb-2">DESIGN PHILOSOPHY &bull; 20 PRINCIPLES</span>
+          <h3 class="text-xl sm:text-3xl font-black tracking-tight text-[#141413]">
+            Good UI looks beautiful; <span class="font-serif italic font-normal text-[#E0532C]">good UX makes it easy to use.</span>
+          </h3>
+        </div>
+
+        <div role="tablist" aria-label="UI/UX Design Principle Categories" class="flex flex-wrap gap-2">
+          <button type="button" role="tab" aria-selected="true" id="ux-tab-0" onclick="switchUxPillar(0)" class="min-h-[44px] px-4 py-2 rounded-full bg-[#141413] text-white font-mono text-xs font-semibold transition-colors">
+            01 Clarity &amp; Hierarchy
+          </button>
+          <button type="button" role="tab" aria-selected="false" id="ux-tab-1" onclick="switchUxPillar(1)" class="min-h-[44px] px-4 py-2 rounded-full border border-[#DDD8CC] bg-[#F5F2EB] text-[#141413] hover:border-[#141413] font-mono text-xs font-semibold transition-colors">
+            02 Ergonomics &amp; Affordance
+          </button>
+          <button type="button" role="tab" aria-selected="false" id="ux-tab-2" onclick="switchUxPillar(2)" class="min-h-[44px] px-4 py-2 rounded-full border border-[#DDD8CC] bg-[#F5F2EB] text-[#141413] hover:border-[#141413] font-mono text-xs font-semibold transition-colors">
+            03 Consistency &amp; Layout
+          </button>
+          <button type="button" role="tab" aria-selected="false" id="ux-tab-3" onclick="switchUxPillar(3)" class="min-h-[44px] px-4 py-2 rounded-full border border-[#DDD8CC] bg-[#F5F2EB] text-[#141413] hover:border-[#141413] font-mono text-xs font-semibold transition-colors">
+            04 Accessibility &amp; Safety
+          </button>
+        </div>
+      </div>
+
+      <div id="ux-principles-grid" role="tabpanel" aria-live="polite" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 pt-6"></div>
+    </div>
+
+    <!-- Interactive Capabilities Accordion -->
+    <div class="max-w-4xl mx-auto flex flex-col space-y-3.5">
+      <div id="service-0" class="accordion-item w-full flex flex-col px-5 sm:px-6 py-4 rounded-3xl border border-[#DDD8CC] bg-white hover:border-[#141413] transition-all">
+        <button type="button" onclick="toggleService(0)" aria-expanded="false" aria-controls="service-panel-0" class="w-full min-h-[48px] flex items-center justify-between text-left gap-3">
+          <span class="item-badge w-9 h-9 rounded-full border border-[#DDD8CC] flex items-center justify-center font-mono text-xs font-semibold text-[#141413] shrink-0">1</span>
+          <span class="item-title text-xs sm:text-sm font-bold tracking-widest uppercase text-[#141413] text-center">UI/UX &amp; PRODUCT DESIGN</span>
+          <span class="item-icon w-9 h-9 rounded-full border border-[#DDD8CC] flex items-center justify-center transition-transform shrink-0" aria-hidden="true">
+            <svg class="w-4 h-4 text-[#141413]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </span>
+        </button>
+        <div id="service-panel-0" class="accordion-content">
+          <p class="text-sm text-neutral-700 leading-relaxed max-w-2xl mb-4">
+            User research, wireframing, clear multi-screen user flows, interactive prototyping, and usability testing. Solving real user problems with mobile-first clarity.
+          </p>
+          <div class="flex flex-wrap items-center justify-between gap-3 border-t border-[#DDD8CC] pt-3">
+            <span class="text-xs font-mono text-[#57554F]">FOCUS: USER FLOWS, WIREFRAMES, INTERACTIVE STATES, PROTOTYPING</span>
+            <button type="button" onclick="bookSpecificService('UI/UX & Product Design')" class="min-h-[44px] px-3 py-1 text-xs font-bold text-[#E0532C] underline hover:text-[#141413]">INQUIRE ↗</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="service-1" class="accordion-item w-full flex flex-col px-5 sm:px-6 py-4 rounded-3xl border border-[#DDD8CC] bg-white hover:border-[#141413] transition-all">
+        <button type="button" onclick="toggleService(1)" aria-expanded="false" aria-controls="service-panel-1" class="w-full min-h-[48px] flex items-center justify-between text-left gap-3">
+          <span class="item-badge w-9 h-9 rounded-full border border-[#DDD8CC] flex items-center justify-center font-mono text-xs font-semibold text-[#141413] shrink-0">2</span>
+          <span class="item-title text-xs sm:text-sm font-bold tracking-widest uppercase text-[#141413] text-center">DESIGN SYSTEMS &amp; INTERACTION</span>
+          <span class="item-icon w-9 h-9 rounded-full border border-[#DDD8CC] flex items-center justify-center transition-transform shrink-0" aria-hidden="true">
+            <svg class="w-4 h-4 text-[#141413]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </span>
+        </button>
+        <div id="service-panel-1" class="accordion-content">
+          <p class="text-sm text-neutral-700 leading-relaxed max-w-2xl mb-4">
+            Reusable UI components, consistent spacing, color &amp; typography scales, and smooth interactive states built for scalable multi-screen experiences.
+          </p>
+          <div class="flex flex-wrap items-center justify-between gap-3 border-t border-[#DDD8CC] pt-3">
+            <span class="text-xs font-mono text-[#57554F]">DELIVERABLES: REUSABLE COMPONENTS, DESIGN TOKENS, FIGMA / SKETCH</span>
+            <button type="button" onclick="bookSpecificService('Design Systems')" class="min-h-[44px] px-3 py-1 text-xs font-bold text-[#E0532C] underline hover:text-[#141413]">INQUIRE ↗</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="service-2" class="accordion-item active w-full flex flex-col px-5 sm:px-6 py-4 rounded-3xl bg-[#141413] text-[#F5F2EB] shadow-xl transition-all">
+        <button type="button" onclick="toggleService(2)" aria-expanded="true" aria-controls="service-panel-2" class="w-full min-h-[48px] flex items-center justify-between text-left gap-3">
+          <span class="item-badge w-9 h-9 rounded-full border border-neutral-700 flex items-center justify-center font-mono text-xs font-semibold text-[#E0532C] shrink-0">3</span>
+          <span class="item-title text-xs sm:text-sm font-bold tracking-widest uppercase text-white text-center">FRONTEND DEVELOPMENT (REACT &amp; TYPESCRIPT)</span>
+          <span class="item-icon w-9 h-9 rounded-full border border-neutral-700 flex items-center justify-center transition-transform rotate-180 shrink-0" aria-hidden="true">
+            <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </span>
+        </button>
+        <div id="service-panel-2" class="accordion-content">
+          <p class="text-sm text-neutral-300 leading-relaxed max-w-2xl mb-4">
+            Mobile-first, accessible web applications built with clean HTML5, CSS3, JavaScript, TypeScript, and React—bringing smooth navigation and intuitive interactions to every screen size.
+          </p>
+          <div class="flex flex-wrap items-center justify-between gap-3 border-t border-neutral-800 pt-3">
+            <span class="text-xs font-mono text-neutral-300">STACK: MOBILE-FIRST, REACT, TYPESCRIPT, HTML5 / CSS3, ACCESSIBILITY</span>
+            <button type="button" onclick="bookSpecificService('Frontend Development')" class="min-h-[44px] px-3 py-1 text-xs font-bold underline text-[#E0532C] hover:text-white">INQUIRE ↗</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- END: Skills & Capabilities Section -->
+
+  <!-- BEGIN: Contact / Let's Talk Footer -->
+  <footer class="w-full bg-[#0E0E0D] text-[#F5F2EB] pt-20 safe-bottom-pad mt-12" data-purpose="footer-section" id="contact">
+    <div class="max-w-[1400px] mx-auto px-5 sm:px-6 md:px-14 flex flex-col items-center">
+      
+      <span class="footer-reveal-item footer-delay-1 font-mono text-[11px] uppercase tracking-[0.25em] text-[#E0532C] mb-2 text-center">
+        OPEN FOR FREELANCE &amp; FULL-TIME OPPORTUNITIES
+      </span>
+
+      <!-- Metallic Callout Headline -->
+      <div class="w-full text-center py-4 md:py-8 footer-reveal-item footer-delay-1">
+        <button type="button" onclick="openContactModal()" class="min-h-[44px] text-[clamp(2.5rem,12vw,9.5rem)] font-black uppercase leading-none tracking-tight footer-metallic-title select-none cursor-pointer">
+          LET'S TALK
+        </button>
+      </div>
+
+      <p class="footer-reveal-item footer-delay-2 font-mono text-xs text-neutral-300 tracking-wider uppercase text-center">
+        LUDHIANA, PUNJAB, INDIA &bull; WILLING TO RELOCATE
+      </p>
+
+      <!-- Centered & Evenly Spaced Footer Action Row -->
+      <div class="flex flex-wrap items-center justify-center gap-3.5 mt-8 mb-16 max-w-3xl">
+        <a class="footer-reveal-item footer-delay-2 min-h-[44px] inline-flex items-center px-5 py-2.5 rounded-full border border-neutral-700 hover:border-[#E0532C] font-mono text-xs font-medium tracking-wider uppercase transition text-neutral-200 hover:text-white" href="https://github.com/helloshubhamtiwari" target="_blank" rel="noopener noreferrer">
+          GITHUB
+        </a>
+        <a class="footer-reveal-item footer-delay-3 min-h-[44px] inline-flex items-center px-5 py-2.5 rounded-full border border-neutral-700 hover:border-[#E0532C] font-mono text-xs font-medium tracking-wider uppercase transition text-neutral-200 hover:text-white" href="https://www.linkedin.com/in/shubamtiwari-dev" target="_blank" rel="noopener noreferrer">
+          LINKEDIN
+        </a>
+        <button type="button" onclick="copyContactEmail(this)" class="footer-reveal-item footer-delay-4 min-h-[44px] inline-flex items-center px-5 py-2.5 rounded-full border border-neutral-700 hover:border-white font-mono text-xs font-medium tracking-wider transition text-neutral-200 hover:text-white">
+          Shubhamtiwariinbox@gmail.com
+        </button>
+        <span id="footer-resume-slot" class="footer-reveal-item footer-delay-5 inline-flex"></span>
+        <button type="button" onclick="openContactModal()" class="footer-reveal-item footer-delay-6 min-h-[44px] inline-flex items-center px-7 py-2.5 rounded-full bg-[#E0532C] text-white hover:bg-[#c84623] text-xs font-bold tracking-wider uppercase transition">
+          CONTACT ME ↗
+        </button>
+      </div>
+
+      <!-- Bottom Credits Bar -->
+      <div class="w-full pt-8 border-t border-neutral-800 flex flex-col md:flex-row items-center justify-between font-mono text-[11px] tracking-widest uppercase text-neutral-400 font-semibold gap-4 text-center">
+        <div class="footer-reveal-item footer-delay-7">&copy; <span id="copyright-year"></span> SHUBHAM TIWARI. ALL RIGHTS RESERVED</div>
+        <div class="footer-reveal-item footer-delay-7">UI/UX DESIGNER &amp; FRONTEND DEVELOPER</div>
+      </div>
+
+    </div>
+  </footer>
+  <!-- END: Contact / Let's Talk Footer -->
+
+  <script>
+    (function initFooterExtras() {
+      const yearEl = document.getElementById('copyright-year');
+      if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+      const footer = document.getElementById('contact');
+      if (!footer) return;
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            footer.classList.add('footer-section-active');
+          } else {
+            footer.classList.remove('footer-section-active');
+          }
+        });
+      }, {
+        threshold: 0.12,
+        rootMargin: '0px 0px -40px 0px'
+      });
+
+      observer.observe(footer);
+    })();
+  </script>
+
+  <!-- MODAL: Project Detail Modal -->
+  <div id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-title" onclick="if(event.target === this) closeProjectModal()" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-md opacity-0 pointer-events-none flex items-end sm:items-center justify-center p-3 sm:p-4">
+    <div id="project-modal-card" class="bg-[#F5F2EB] rounded-[28px] sm:rounded-[32px] max-w-2xl w-full max-h-[90dvh] overflow-y-auto overscroll-contain no-scrollbar p-5 sm:p-8 md:p-9 shadow-2xl border border-[#DDD8CC] opacity-0 scale-[0.94] translate-y-4 relative">
+      <div class="relative text-center pb-4 mb-5 border-b border-[#DDD8CC] pr-12 pl-12">
+        <span id="modal-project-category" class="block font-mono text-[11px] font-bold tracking-widest uppercase text-[#E0532C] mb-1">CATEGORY</span>
+        <h3 id="modal-project-title" class="text-xl sm:text-3xl font-black uppercase text-[#141413] tracking-tight">PROJECT TITLE</h3>
+        <button id="project-modal-close" type="button" onclick="closeProjectModal()" class="absolute right-0 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full border border-[#C9C3B6] flex items-center justify-center text-[#141413] hover:border-[#141413] hover:bg-white transition-colors" aria-label="Close project details modal">✕</button>
+      </div>
+      <div id="modal-project-body" class="space-y-5 text-sm text-neutral-700"></div>
+    </div>
+  </div>
+
+  <!-- MODAL: Contact Form Modal (Fits small screens, 16px inputs to prevent iOS zoom, keyboard safe) -->
+  <div id="contact-modal" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title" onclick="if(event.target === this) closeContactModal()" class="fixed inset-0 z-50 bg-black/75 backdrop-blur-md opacity-0 pointer-events-none transition-opacity duration-300 flex items-end sm:items-center justify-center p-3 sm:p-4">
+    <div id="contact-modal-card" class="bg-[#F5F2EB] rounded-3xl max-w-lg w-full max-h-[90dvh] overflow-y-auto overscroll-contain p-5 sm:p-6 md:p-8 shadow-2xl border border-[#DDD8CC] transform scale-95 transition-transform duration-300">
+      <div class="flex justify-between items-center border-b border-[#DDD8CC] pb-4 mb-5">
+        <div>
+          <span class="font-mono text-[11px] font-bold tracking-widest uppercase text-[#E0532C]">START A CONVERSATION</span>
+          <h3 id="contact-modal-title" class="text-xl font-black uppercase text-[#141413]">MESSAGE SHUBHAM</h3>
+        </div>
+        <button id="contact-modal-close" type="button" onclick="closeContactModal()" aria-label="Close contact dialog" class="w-11 h-11 rounded-full border border-[#C9C3B6] flex items-center justify-center text-[#141413] hover:border-[#141413] hover:bg-white transition-colors shrink-0">✕</button>
+      </div>
+      
+      <form id="contact-form" novalidate onsubmit="submitContactForm(event)" class="space-y-4">
+        <div>
+          <label for="contact-name" class="block font-mono text-[11px] font-bold uppercase tracking-wider text-[#141413] mb-1">Your Name <span class="text-[#E0532C]">*</span></label>
+          <input type="text" id="contact-name" required autocomplete="name" placeholder="Alex Morgan" class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-[#DDD8CC] bg-white focus:border-[#E0532C] text-base">
+          <p id="err-contact-name" class="hidden mt-1 text-xs font-medium text-[#C03818]" role="alert"></p>
+        </div>
+        <div>
+          <label for="contact-email" class="block font-mono text-[11px] font-bold uppercase tracking-wider text-[#141413] mb-1">Email Address <span class="text-[#E0532C]">*</span></label>
+          <input type="email" id="contact-email" required autocomplete="email" placeholder="alex@company.com" class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-[#DDD8CC] bg-white focus:border-[#E0532C] text-base">
+          <p id="err-contact-email" class="hidden mt-1 text-xs font-medium text-[#C03818]" role="alert"></p>
+        </div>
+        <div>
+          <label for="contact-service" class="block font-mono text-[11px] font-bold uppercase tracking-wider text-[#141413] mb-1">Opportunity / Scope</label>
+          <select id="contact-service" class="w-full min-h-[44px] px-4 py-2.5 rounded-xl border border-[#DDD8CC] focus:border-[#E0532C] text-base bg-white">
+            <option value="Full-Time UI/UX or Frontend Role">Full-Time UI/UX or Frontend Role</option>
+            <option value="UI/UX & Product Design">UI/UX &amp; Product Design</option>
+            <option value="Design Systems">Design Systems &amp; Prototyping</option>
+            <option value="Frontend Development">Frontend Development (React / TypeScript)</option>
+            <option value="Other / Collaboration">Other / Freelance Collaboration</option>
+          </select>
+        </div>
+        <div>
+          <label for="contact-message" class="block font-mono text-[11px] font-bold uppercase tracking-wider text-[#141413] mb-1">Message <span class="text-[#E0532C]">*</span></label>
+          <textarea id="contact-message" rows="3" required placeholder="Tell me about the role, project, or timeline..." class="w-full px-4 py-2.5 rounded-xl border border-[#DDD8CC] bg-white focus:border-[#E0532C] text-base"></textarea>
+          <p id="err-contact-message" class="hidden mt-1 text-xs font-medium text-[#C03818]" role="alert"></p>
+        </div>
+
+        <div id="contact-form-status" class="hidden p-3 rounded-xl text-xs font-medium" role="status" aria-live="polite"></div>
+
+        <div class="flex flex-col sm:flex-row gap-2.5 pt-1">
+          <button id="contact-submit-btn" type="submit" class="flex-1 min-h-[48px] py-3 px-4 bg-[#141413] text-white rounded-xl text-xs font-bold tracking-widest uppercase hover:bg-[#E0532C] transition">
+            SEND MESSAGE ↗
+          </button>
+          <button type="button" onclick="copyContactEmail(this)" class="min-h-[48px] py-3 px-4 rounded-xl border border-[#C9C3B6] bg-white hover:border-[#141413] font-mono text-xs font-bold uppercase text-[#141413] transition">
+            COPY EMAIL
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT: Portfolio UI, Resume Links, Project Links & Form Logic -->
+  <script>
+    // Render Resume Buttons cleanly from RESUME_LINK
+    function renderResumeButtons() {
+      const hasLink = typeof RESUME_LINK === 'string' && RESUME_LINK.trim().length > 0;
+      const href = hasLink ? RESUME_LINK.trim() : '';
+
+      const configs = [
+        {
+          slotId: 'nav-resume-slot',
+          label: 'RESUME ↓',
+          enabledClass: 'min-h-[44px] inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-[#141413] text-[#141413] hover:bg-[#141413] hover:text-white text-[11px] font-mono font-semibold tracking-[0.14em] uppercase transition-colors whitespace-nowrap',
+          disabledClass: 'resume-btn-disabled min-h-[44px] inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-[#C9C3B6] text-[#57554F] text-[11px] font-mono font-semibold tracking-[0.14em] uppercase whitespace-nowrap'
+        },
+        {
+          slotId: 'mobile-resume-slot',
+          label: 'RESUME ↓',
+          enabledClass: 'w-full min-h-[48px] inline-flex items-center justify-center gap-2 rounded-full border border-[#141413] text-[#141413] hover:bg-[#141413] hover:text-white font-mono text-xs font-bold tracking-widest uppercase transition-colors',
+          disabledClass: 'resume-btn-disabled w-full min-h-[48px] inline-flex items-center justify-center gap-2 rounded-full border border-[#C9C3B6] text-[#57554F] bg-white/60 font-mono text-xs font-bold tracking-widest uppercase'
+        },
+        {
+          slotId: 'hero-resume-slot',
+          label: 'Download Resume',
+          enabledClass: 'min-h-[44px] inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-[#141413] text-[#141413] hover:bg-[#141413] hover:text-white text-xs font-bold tracking-wider transition-colors whitespace-nowrap',
+          disabledClass: 'resume-btn-disabled min-h-[44px] inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-[#C9C3B6] bg-white/60 text-[#57554F] text-xs font-bold tracking-wider whitespace-nowrap'
+        },
+        {
+          slotId: 'footer-resume-slot',
+          label: 'Download Resume',
+          enabledClass: 'min-h-[44px] inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-neutral-500 hover:border-white text-white font-mono text-xs font-medium tracking-wider uppercase transition whitespace-nowrap',
+          disabledClass: 'resume-btn-disabled min-h-[44px] inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-neutral-700 text-neutral-400 font-mono text-xs font-medium tracking-wider uppercase whitespace-nowrap'
+        }
+      ];
+
+      configs.forEach((cfg) => {
+        const slot = document.getElementById(cfg.slotId);
+        if (!slot) return;
+        if (hasLink) {
+          slot.innerHTML = `<a href="${href}" target="_blank" rel="noopener noreferrer" class="${cfg.enabledClass}">${cfg.label}</a>`;
+        } else {
+          slot.innerHTML = `<button type="button" disabled aria-disabled="true" title="Coming soon" data-tooltip="Coming soon" aria-label="${cfg.label} (Coming soon)" class="${cfg.disabledClass}">${cfg.label}</button>`;
+        }
+      });
+    }
+    renderResumeButtons();
+
+    // Update "INSPECT CASE STUDY" & "OPEN SELECTED PROJECT" buttons from PROJECTS[].link
+    function renderProjectActionButton(slotId, item, activeLabel, styleType) {
+      const slot = document.getElementById(slotId);
+      if (!slot) return;
+      const url = item && typeof item.link === 'string' ? item.link.trim() : '';
+
+      const baseEnabled = styleType === 'primary'
+        ? 'min-h-[44px] px-5 py-2.5 rounded-full bg-[#141413] hover:bg-[#E0532C] text-white font-mono text-xs font-semibold uppercase tracking-wider transition-colors inline-flex items-center gap-2'
+        : 'min-h-[44px] px-5 py-2.5 rounded-full border border-[#141413] hover:bg-[#141413] hover:text-white text-[#141413] font-mono text-xs font-semibold uppercase tracking-wider transition-colors inline-flex items-center gap-2';
+
+      const baseDisabled = 'min-h-[44px] px-5 py-2.5 rounded-full border border-[#C9C3B6] bg-white/70 text-[#57554F] font-mono text-xs font-semibold uppercase tracking-wider inline-flex items-center gap-2 opacity-65 cursor-not-allowed';
+
+      if (url) {
+        slot.innerHTML = `<a href="${url}" target="_blank" rel="noopener noreferrer" class="${baseEnabled}"><span>${activeLabel}</span><span aria-hidden="true">↗</span></a>`;
+      } else {
+        slot.innerHTML = `<button type="button" disabled aria-disabled="true" title="Coming soon" class="${baseDisabled}"><span>Coming soon</span></button>`;
+      }
+    }
+
+    // 20 UI/UX Design Principles
+    const UX_PILLARS = [
+      [
+        { num: '01', name: 'Simplicity', desc: 'Keep designs clean and easy to understand.' },
+        { num: '03', name: 'Visual Hierarchy', desc: 'Highlight the most important elements.' },
+        { num: '08', name: 'Visibility', desc: 'Keep important options easy to find.' },
+        { num: '17', name: 'Contrast', desc: 'Make important elements stand out.' },
+        { num: '19', name: 'Typography', desc: 'Use readable fonts and sizes.' }
+      ],
+      [
+        { num: '04', name: 'User-Centered Design', desc: 'Design according to user needs.' },
+        { num: '07', name: 'Affordance', desc: 'Make elements look how they function.' },
+        { num: '09', name: 'Usability', desc: 'Make products easy to use.' },
+        { num: '10', name: 'Learnability', desc: 'Make interfaces easy to learn.' },
+        { num: '20', name: "Fitts's Law", desc: 'Make important clickable targets easy to reach.' }
+      ],
+      [
+        { num: '02', name: 'Consistency', desc: 'Maintain the same styles and patterns.' },
+        { num: '13', name: 'Consistency & Standards', desc: 'Follow familiar design patterns.' },
+        { num: '14', name: 'Recognition Over Recall', desc: 'Show options instead of making users remember.' },
+        { num: '15', name: 'Proximity', desc: 'Keep related elements together.' },
+        { num: '16', name: 'Alignment', desc: 'Arrange elements neatly.' },
+        { num: '18', name: 'Whitespace', desc: 'Give elements enough breathing space.' }
+      ],
+      [
+        { num: '05', name: 'Accessibility', desc: 'Make designs usable for everyone.' },
+        { num: '06', name: 'Feedback', desc: 'Show users when an action is completed.' },
+        { num: '11', name: 'Flexibility', desc: 'Support different user needs.' },
+        { num: '12', name: 'Error Prevention', desc: 'Prevent mistakes before they happen.' }
+      ]
+    ];
+
+    function switchUxPillar(pillarIdx) {
+      const grid = document.getElementById('ux-principles-grid');
+      if (!grid || !UX_PILLARS[pillarIdx]) return;
+
+      for (let i = 0; i < 4; i++) {
+        const tab = document.getElementById(`ux-tab-${i}`);
+        if (!tab) continue;
+        const active = i === pillarIdx;
+        tab.setAttribute('aria-selected', active ? 'true' : 'false');
+        tab.className = active
+          ? 'min-h-[44px] px-4 py-2 rounded-full bg-[#141413] text-white font-mono text-xs font-semibold transition-colors'
+          : 'min-h-[44px] px-4 py-2 rounded-full border border-[#DDD8CC] bg-[#F5F2EB] text-[#141413] hover:border-[#141413] font-mono text-xs font-semibold transition-colors';
+      }
+
+      const items = UX_PILLARS[pillarIdx];
+      grid.className = items.length === 6
+        ? 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 pt-6'
+        : items.length === 4
+          ? 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-6'
+          : 'grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 pt-6';
+
+      grid.innerHTML = items.map(p => `
+        <div class="p-4 rounded-2xl bg-[#F5F2EB] border border-[#DDD8CC] flex flex-col justify-between gap-2">
+          <div class="flex items-center justify-between">
+            <span class="font-mono text-xs font-bold text-[#E0532C]">#${p.num}</span>
+            <span class="w-1.5 h-1.5 rounded-full bg-[#141413]/30" aria-hidden="true"></span>
+          </div>
+          <div>
+            <h4 class="text-sm font-extrabold text-[#141413] mb-1">${p.name}</h4>
+            <p class="text-xs text-[#57554F] leading-relaxed">${p.desc}</p>
+          </div>
+        </div>
+      `).join('');
+    }
+    switchUxPillar(0);
+
+    // Capabilities Accordion Logic
+    function toggleService(index) {
+      const items = document.querySelectorAll('.accordion-item');
+      items.forEach((item, i) => {
+        const btn = item.querySelector('button[aria-expanded]');
+        const badge = item.querySelector('.item-badge');
+        const title = item.querySelector('.item-title');
+        const icon = item.querySelector('.item-icon');
+        const iconSvg = icon.querySelector('svg');
+        const currentlyActive = item.classList.contains('active');
+        const shouldOpen = i === index ? !currentlyActive : false;
+
+        if (shouldOpen) {
+          item.classList.add('active', 'bg-[#141413]', 'text-[#F5F2EB]', 'shadow-xl');
+          item.classList.remove('bg-white', 'text-[#141413]', 'border-[#DDD8CC]');
+          if (btn) btn.setAttribute('aria-expanded', 'true');
+          badge.className = 'item-badge w-9 h-9 rounded-full border border-neutral-700 flex items-center justify-center font-mono text-xs font-semibold text-[#E0532C] shrink-0';
+          title.className = 'item-title text-xs sm:text-sm font-bold tracking-widest uppercase text-white text-center';
+          icon.className = 'item-icon w-9 h-9 rounded-full border border-neutral-700 flex items-center justify-center transition-transform rotate-180 shrink-0';
+          iconSvg.className = 'w-4 h-4 text-white';
+        } else {
+          item.classList.remove('active', 'bg-[#141413]', 'text-[#F5F2EB]', 'shadow-xl');
+          item.classList.add('bg-white', 'text-[#141413]', 'border-[#DDD8CC]');
+          if (btn) btn.setAttribute('aria-expanded', 'false');
+          badge.className = 'item-badge w-9 h-9 rounded-full border border-[#DDD8CC] flex items-center justify-center font-mono text-xs font-semibold text-[#141413] shrink-0';
+          title.className = 'item-title text-xs sm:text-sm font-bold tracking-widest uppercase text-[#141413] text-center';
+          icon.className = 'item-icon w-9 h-9 rounded-full border border-[#DDD8CC] flex items-center justify-center transition-transform rotate-0 shrink-0';
+          iconSvg.className = 'w-4 h-4 text-[#141413]';
+        }
+      });
+    }
+
+    function selectService(index) {
+      const item = document.getElementById(`service-${index}`);
+      if (item && !item.classList.contains('active')) {
+        toggleService(index);
+      }
+    }
+
+    function bookSpecificService(serviceName) {
+      openContactModal();
+      const select = document.getElementById('contact-service');
+      if (select) {
+        for (let i = 0; i < select.options.length; i++) {
+          if (select.options[i].text.includes(serviceName) || select.options[i].value.includes(serviceName)) {
+            select.selectedIndex = i;
+            break;
+          }
+        }
+      }
+    }
+
+    let lastFocusedElement = null;
+
+    // Project Detail Modal
+    function openProjectModal(item) {
+      if (!item || typeof item !== 'object') return;
+      lastFocusedElement = document.activeElement;
+
+      const category = item.subtitle || 'CASE STUDY';
+      const title = item.title || 'PROJECT DETAILS';
+      document.getElementById('modal-project-category').innerText = category;
+      document.getElementById('modal-project-title').innerText = title;
+
+      const isMobile = window.innerWidth < 768;
+      const imgSrc = (isMobile && item.coverImageMobile) ? item.coverImageMobile : (item.coverImage || item.src || item.image || '');
+      const projectUrl = typeof item.link === 'string' ? item.link.trim() : '';
+
+      let html = '';
+      if (imgSrc) {
+        html += `
+          <div class="w-full aspect-[16/10] rounded-2xl overflow-hidden border border-[#DDD8CC] bg-[#EAE5D9] shadow-inner">
+            <img src="${imgSrc}" alt="${item.alt || title}" width="1344" height="840" loading="lazy" decoding="async" class="w-full h-full object-cover object-center" />
+          </div>
+        `;
+      }
+      if (item.description) {
+        html += `<p class="text-neutral-700 leading-relaxed font-normal text-sm sm:text-base text-center max-w-xl mx-auto">${item.description}</p>`;
+      }
+      if (item.stats) {
+        html += `
+          <div class="bg-white p-4 rounded-2xl border border-[#DDD8CC] text-center">
+            <p class="font-mono text-[11px] font-bold uppercase tracking-wider text-[#E0532C] mb-1">Key Highlights</p>
+            <p class="text-xs sm:text-sm text-[#141413] font-medium">${item.stats}</p>
+          </div>
+        `;
+      }
+      if (item.deliverables && item.deliverables.length) {
+        html += `
+          <div>
+            <h4 class="font-mono text-xs font-bold uppercase tracking-wider text-[#141413] mb-2 text-center">Deliverables &amp; Focus</h4>
+            <ul class="list-disc pl-5 space-y-1 text-xs sm:text-sm text-neutral-700 max-w-md mx-auto">
+              ${item.deliverables.map(d => `<li>${d}</li>`).join('')}
+            </ul>
+          </div>
+        `;
+      }
+      if (item.tools && item.tools.length) {
+        html += `
+          <div>
+            <h4 class="font-mono text-xs font-bold uppercase tracking-wider text-[#141413] mb-2 text-center">Tools &amp; Stack</h4>
+            <div class="flex flex-wrap justify-center gap-2">
+              ${item.tools.map(t => `<span class="px-3 py-1 bg-white border border-[#DDD8CC] text-[#141413] font-mono text-[11px] font-semibold rounded-full uppercase">${t}</span>`).join('')}
+            </div>
+          </div>
+        `;
+      }
+
+      if (projectUrl) {
+        html += `
+          <div class="pt-2 flex justify-center items-center">
+            <a href="${projectUrl}" target="_blank" rel="noopener noreferrer" class="min-h-[44px] inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full bg-[#141413] hover:bg-[#E0532C] text-white text-xs font-bold uppercase tracking-wider transition-all shadow-md">
+              <span>View Project</span><span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        `;
+      } else {
+        html += `
+          <div class="pt-2 flex justify-center items-center">
+            <button type="button" disabled aria-disabled="true" title="Coming soon" class="min-h-[44px] inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full border border-[#C9C3B6] bg-white/70 text-[#57554F] font-mono text-xs font-bold uppercase tracking-wider opacity-70 cursor-not-allowed">
+              Coming soon
+            </button>
+          </div>
+        `;
+      }
+
+      document.getElementById('modal-project-body').innerHTML = html;
+
+      const modal = document.getElementById('project-modal');
+      const card = document.getElementById('project-modal-card');
+      if (!modal || !card) return;
+
+      modal.classList.remove('pointer-events-none');
+      void modal.offsetWidth;
+      requestAnimationFrame(() => {
+        modal.classList.remove('opacity-0');
+        card.classList.remove('opacity-0', 'scale-[0.94]', 'translate-y-4');
+        card.classList.add('opacity-100', 'scale-100', 'translate-y-0');
+        document.getElementById('project-modal-close')?.focus();
+      });
+    }
+    window.openProjectModal = openProjectModal;
+
+    function closeProjectModal() {
+      const modal = document.getElementById('project-modal');
+      const card = document.getElementById('project-modal-card');
+      if (!modal || !card) return;
+
+      window.flexCarouselInstance?.closeFocus?.();
+      modal.classList.add('opacity-0');
+      card.classList.remove('opacity-100', 'scale-100', 'translate-y-0');
+      card.classList.add('opacity-0', 'scale-[0.94]', 'translate-y-4');
+      setTimeout(() => {
+        if (modal.classList.contains('opacity-0')) {
+          modal.classList.add('pointer-events-none');
+          if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
+            lastFocusedElement.focus();
+          }
+        }
+      }, 360);
+    }
+
+    function openContactModal() {
+      lastFocusedElement = document.activeElement;
+      clearContactErrors();
+      setFormStatus('', '');
+      const submitBtn = document.getElementById('contact-submit-btn');
+      if (submitBtn) {
+        const hasEndpoint = typeof FORM_ENDPOINT === 'string' && FORM_ENDPOINT.trim().length > 0;
+        submitBtn.disabled = false;
+        submitBtn.textContent = hasEndpoint ? 'SEND MESSAGE ↗' : 'OPEN EMAIL APP ↗';
+      }
+      const modal = document.getElementById('contact-modal');
+      const card = document.getElementById('contact-modal-card');
+      modal.classList.remove('opacity-0', 'pointer-events-none');
+      card.classList.remove('scale-95');
+      card.classList.add('scale-100');
+      setTimeout(() => document.getElementById('contact-name')?.focus(), 80);
+    }
+
+    function closeContactModal() {
+      const modal = document.getElementById('contact-modal');
+      const card = document.getElementById('contact-modal-card');
+      modal.classList.add('opacity-0', 'pointer-events-none');
+      card.classList.remove('scale-100');
+      card.classList.add('scale-95');
+      if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
+        lastFocusedElement.focus();
+      }
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        const projectModal = document.getElementById('project-modal');
+        if (projectModal && !projectModal.classList.contains('pointer-events-none')) {
+          closeProjectModal();
+        }
+        const contactModal = document.getElementById('contact-modal');
+        if (contactModal && !contactModal.classList.contains('pointer-events-none')) {
+          closeContactModal();
+        }
+        const drawer = document.getElementById('mobile-drawer');
+        if (drawer && !drawer.classList.contains('pointer-events-none')) {
+          toggleMobileMenu();
+        }
+      }
+    });
+
+    function setFieldError(inputId, errId, msg) {
+      const input = document.getElementById(inputId);
+      const err = document.getElementById(errId);
+      if (!input || !err) return;
+      if (msg) {
+        input.setAttribute('aria-invalid', 'true');
+        input.classList.add('border-[#C03818]');
+        err.textContent = msg;
+        err.classList.remove('hidden');
+      } else {
+        input.removeAttribute('aria-invalid');
+        input.classList.remove('border-[#C03818]');
+        err.textContent = '';
+        err.classList.add('hidden');
+      }
+    }
+
+    function clearContactErrors() {
+      setFieldError('contact-name', 'err-contact-name', '');
+      setFieldError('contact-email', 'err-contact-email', '');
+      setFieldError('contact-message', 'err-contact-message', '');
+    }
+
+    function setFormStatus(type, msg) {
+      const statusEl = document.getElementById('contact-form-status');
+      if (!statusEl) return;
+      if (!msg) {
+        statusEl.className = 'hidden p-3 rounded-xl text-xs font-medium';
+        statusEl.textContent = '';
+        return;
+      }
+      statusEl.textContent = msg;
+      statusEl.className = type === 'error'
+        ? 'p-3 rounded-xl text-xs font-semibold bg-[#C03818]/10 border border-[#C03818]/30 text-[#9B2910]'
+        : 'p-3 rounded-xl text-xs font-semibold bg-emerald-500/10 border border-emerald-700/30 text-emerald-900';
+    }
+
+    ['contact-name', 'contact-email', 'contact-message'].forEach((id) => {
+      const el = document.getElementById(id);
+      if (!el) return;
+      el.addEventListener('input', () => {
+        setFieldError(id, `err-${id}`, '');
+      });
+      // Keep focused field visible when mobile on-screen keyboard opens
+      el.addEventListener('focus', () => {
+        setTimeout(() => el.scrollIntoView({ block: 'nearest', behavior: 'smooth' }), 250);
+      });
+    });
+
+    async function submitContactForm(e) {
+      e.preventDefault();
+      clearContactErrors();
+      setFormStatus('', '');
+
+      const name = document.getElementById('contact-name').value.trim();
+      const senderEmail = document.getElementById('contact-email').value.trim();
+      const service = document.getElementById('contact-service').value;
+      const message = document.getElementById('contact-message').value.trim();
+
+      let valid = true;
+      if (name.length < 2) {
+        setFieldError('contact-name', 'err-contact-name', 'Please enter your name (at least 2 characters).');
+        valid = false;
+      }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(senderEmail)) {
+        setFieldError('contact-email', 'err-contact-email', 'Please enter a valid email address so Shubham can reply.');
+        valid = false;
+      }
+      if (message.length < 10) {
+        setFieldError('contact-message', 'err-contact-message', 'Please add a short message (at least 10 characters).');
+        valid = false;
+      }
+      if (!valid) return;
+
+      const endpoint = typeof FORM_ENDPOINT === 'string' ? FORM_ENDPOINT.trim() : '';
+      const submitBtn = document.getElementById('contact-submit-btn');
+
+      if (endpoint) {
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'SENDING...';
+        }
+        try {
+          const response = await fetch(endpoint, {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'Accept': 'application/json'
+            },
+            body: JSON.stringify({ name, email: senderEmail, scope: service, message })
+          });
+          if (!response.ok) {
+            throw new Error(`Request failed (${response.status})`);
+          }
+          setFormStatus('success', `Thank you, ${name}! Your message has been sent.`);
+          showToast('Message sent successfully!');
+          document.getElementById('contact-form').reset();
+        } catch (err) {
+          setFormStatus('error', 'Could not send via form endpoint right now. Please try Copy Email or email Shubhamtiwariinbox@gmail.com.');
+        } finally {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.textContent = 'SEND MESSAGE ↗';
+          }
+        }
+        return;
+      }
+
+      // Fallback when FORM_ENDPOINT is empty
+      const subject = encodeURIComponent(`[Portfolio Inquiry] ${service} — ${name}`);
+      const body = encodeURIComponent(`Hi Shubham,\n\nName: ${name}\nEmail: ${senderEmail}\nScope: ${service}\n\n${message}`);
+      window.location.href = `mailto:Shubhamtiwariinbox@gmail.com?subject=${subject}&body=${body}`;
+
+      setFormStatus('success', `Opening email app for ${name} — or copy Shubhamtiwariinbox@gmail.com.`);
+      showToast(`Email draft opened for ${name}.`);
+      document.getElementById('contact-form').reset();
+    }
+
+    function copyContactEmail(triggerBtn) {
+      const email = 'Shubhamtiwariinbox@gmail.com';
+      const fallbackCopy = () => {
+        const ta = document.createElement('textarea');
+        ta.value = email;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+      };
+
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(email).catch(fallbackCopy);
+      } else {
+        fallbackCopy();
+      }
+
+      if (triggerBtn && triggerBtn.tagName === 'BUTTON') {
+        const orig = triggerBtn.textContent;
+        triggerBtn.textContent = 'COPIED ✓';
+        setTimeout(() => { triggerBtn.textContent = orig; }, 1800);
+      }
+      showToast('Copied email: Shubhamtiwariinbox@gmail.com');
+    }
+
+    function toggleMobileMenu() {
+      const drawer = document.getElementById('mobile-drawer');
+      const content = document.getElementById('mobile-drawer-content');
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const isOpen = !drawer.classList.contains('pointer-events-none');
+
+      if (isOpen) {
+        drawer.classList.add('opacity-0', 'pointer-events-none');
+        content.classList.add('translate-x-full');
+        if (menuBtn) {
+          menuBtn.setAttribute('aria-expanded', 'false');
+          menuBtn.focus();
+        }
+      } else {
+        drawer.classList.remove('opacity-0', 'pointer-events-none');
+        content.classList.remove('translate-x-full');
+        if (menuBtn) menuBtn.setAttribute('aria-expanded', 'true');
+        setTimeout(() => document.getElementById('mobile-menu-close')?.focus(), 80);
+      }
+    }
+
+    function showToast(message) {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      toast.className = 'bg-[#141413] text-[#F5F2EB] px-5 py-3 rounded-full font-mono text-xs font-semibold shadow-2xl flex items-center gap-2.5 transform translate-y-4 opacity-0 transition-all duration-300 pointer-events-auto border border-white/15';
+      toast.innerHTML = `<span class="text-[#E0532C]">●</span><span>${message}</span>`;
+      container.appendChild(toast);
+
+      setTimeout(() => {
+        toast.classList.remove('translate-y-4', 'opacity-0');
+      }, 10);
+
+      setTimeout(() => {
+        toast.classList.add('translate-y-4', 'opacity-0');
+        setTimeout(() => toast.remove(), 300);
+      }, 3500);
+    }
+
+    function initApp() {
+      const sections = document.querySelectorAll('section[id], main[id]');
+      const navLinks = {
+        'home': document.getElementById('nav-home'),
+        'about': document.getElementById('nav-about'),
+        'experience': document.getElementById('nav-experience'),
+        'projects': document.getElementById('nav-projects'),
+        'services': document.getElementById('nav-services')
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const id = entry.target.getAttribute('id');
+            Object.keys(navLinks).forEach(k => {
+              if (navLinks[k]) {
+                if (k === id) {
+                  navLinks[k].classList.add('text-[#141413]', 'underline', 'decoration-[#E0532C]', 'decoration-2', 'underline-offset-8');
+                } else {
+                  navLinks[k].classList.remove('text-[#141413]', 'underline', 'decoration-[#E0532C]', 'decoration-2', 'underline-offset-8');
+                }
+              }
+            });
+          }
+        });
+      }, { rootMargin: '-20% 0px -60% 0px' });
+
+      sections.forEach(s => observer.observe(s));
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initApp);
+    } else {
+      initApp();
+    }
+  </script>
+
+  <!-- FlexCarousel Initialization (uses shared PROJECTS array) -->
+  <script type="module">
+    import { initFlexCarousel } from './flex-carousel.js';
+
+    function renderDots(containerId, count, activeIndex, onPick, labelPrefix) {
+      const wrap = document.getElementById(containerId);
+      if (!wrap) return;
+      wrap.innerHTML = '';
+      for (let i = 0; i < count; i++) {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.role = 'tab';
+        btn.setAttribute('aria-selected', i === activeIndex ? 'true' : 'false');
+        btn.setAttribute('aria-label', `${labelPrefix} ${i + 1}`);
+        btn.className = 'w-11 h-11 flex items-center justify-center rounded-full';
+        const dot = document.createElement('span');
+        dot.className = i === activeIndex
+          ? 'block h-2 w-6 rounded-full bg-[#E0532C] transition-all'
+          : 'block h-2 w-2 rounded-full bg-[#C9C3B6] transition-all';
+        btn.appendChild(dot);
+        btn.addEventListener('click', () => onPick(i));
+        wrap.appendChild(btn);
+      }
+    }
+
+    function syncFlexUI(index, item, instance) {
+      const total = PROJECTS.length;
+      const idx = Math.min(Math.max(index ?? 0, 0), total - 1);
+      const activeItem = item || PROJECTS[idx];
+
+      const counter = document.getElementById('flex-counter');
+      const titleEl = document.getElementById('flex-active-title');
+      if (counter) counter.textContent = `${String(idx + 1).padStart(2, '0')} / ${String(total).padStart(2, '0')}`;
+      if (titleEl && activeItem) titleEl.textContent = activeItem.title;
+
+      renderDots('flex-dots', total, idx, (targetIdx) => instance?.goTo(targetIdx), 'Featured project');
+      window.renderProjectActionButton('flex-inspect-slot', activeItem, 'INSPECT CASE STUDY', 'primary');
+    }
+
+    function startCarousel() {
+      const container = document.getElementById('flex-carousel-container');
+      if (!container) return;
+
+      let instance = null;
+      instance = initFlexCarousel(container, {
+        items: PROJECTS,
+        preset: 'liquid',
+        intro: 'rise',
+        cardHeight: 0.5,
+        gap: 12,
+        squeeze: 0.2,
+        focusOnClick: true,
+        captions: true,
+        onChange: (index, item) => syncFlexUI(index, item, instance),
+        onSelect: (index, item) => {
+          window.openProjectModal?.(item);
+        }
+      });
+
+      window.flexCarouselInstance = instance;
+      syncFlexUI(0, PROJECTS[0], instance);
+
+      document.getElementById('flex-prev-btn')?.addEventListener('click', () => instance?.prev());
+      document.getElementById('flex-next-btn')?.addEventListener('click', () => instance?.next());
+      document.getElementById('projects-content')?.addEventListener('keydown', (e) => {
+        if (e.target === container) return;
+        if (e.key === 'ArrowRight') { e.preventDefault(); instance?.next(); }
+        else if (e.key === 'ArrowLeft') { e.preventDefault(); instance?.prev(); }
+      });
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', startCarousel);
+    } else {
+      startCarousel();
+    }
+  </script>
+
+  <!-- WorksWheel 3D Drum Reel Initialization (uses same shared PROJECTS array) -->
+  <script type="module">
+    import { initWorksWheel } from './works-wheel.js';
+
+    function renderWheelDots(count, activeIndex, wheelInstance) {
+      const wrap = document.getElementById('works-wheel-dots');
+      if (!wrap) return;
+      wrap.innerHTML = '';
+      for (let i = 0; i < count; i++) {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.role = 'tab';
+        btn.setAttribute('aria-selected', i === activeIndex ? 'true' : 'false');
+        btn.setAttribute('aria-label', `Archive project ${i + 1}`);
+        btn.className = 'w-11 h-11 flex items-center justify-center rounded-full';
+        const dot = document.createElement('span');
+        dot.className = i === activeIndex
+          ? 'block h-2 w-6 rounded-full bg-[#E0532C] transition-all'
+          : 'block h-2 w-2 rounded-full bg-[#C9C3B6] transition-all';
+        btn.appendChild(dot);
+        btn.addEventListener('click', () => wheelInstance?.goTo(i));
+        wrap.appendChild(btn);
+      }
+    }
+
+    function syncWheelUI(index, item, wheelInstance) {
+      const total = PROJECTS.length;
+      const idx = Math.min(Math.max(index ?? 0, 0), total - 1);
+      const activeItem = item || PROJECTS[idx];
+
+      const counter = document.getElementById('works-wheel-counter');
+      if (counter) counter.textContent = `${String(idx + 1).padStart(2, '0')} / ${String(total).padStart(2, '0')}`;
+
+      renderWheelDots(total, idx, wheelInstance);
+      window.renderProjectActionButton('works-wheel-inspect-slot', activeItem, 'OPEN SELECTED PROJECT', 'secondary');
+    }
+
+    function startWorksWheel() {
+      const container = document.getElementById('works-wheel-container');
+      if (!container) return;
+
+      let wheelInstance = null;
+      const labelYear = String(new Date().getFullYear()).slice(-2);
+      wheelInstance = initWorksWheel(container, {
+        items: PROJECTS,
+        label: `Archive '${labelYear}`,
+        onChange: (index, item) => syncWheelUI(index, item, wheelInstance),
+        onSelect: (index, item) => {
+          window.openProjectModal?.(item);
+        }
+      });
+
+      window.worksWheelInstance = wheelInstance;
+      syncWheelUI(0, PROJECTS[0], wheelInstance);
+
+      document.getElementById('works-wheel-prev-btn')?.addEventListener('click', () => wheelInstance?.prev());
+      document.getElementById('works-wheel-next-btn')?.addEventListener('click', () => wheelInstance?.next());
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', startWorksWheel);
+    } else {
+      startWorksWheel();
+    }
+  </script>
+  <script type="module" src="./scroll-expand-media.js"></script>
+  <script type="module" src="./experience-section.js"></script>
+</body>
+</html>
